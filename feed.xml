@@ -8,11 +8,11 @@
   <language>en-gb</language>
   <lastBuildDate>Sat, 28 Nov 2026 09:00:00 +0000</lastBuildDate>
   <item>
-    <title>A Practical Definition of a Large Language Model</title>
+    <title>A Practical Definition of a Large Language Model That Survives Scrutiny</title>
     <link>https://jahanzaibawan.com/blog/defining-large-language-model.html</link>
     <guid isPermaLink="true">https://jahanzaibawan.com/blog/defining-large-language-model.html</guid>
     <pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-    <description>A working definition of large language models that holds up under scrutiny, built from mechanism rather than marketing.</description>
+    <description>A working definition of a large language model that holds up under scrutiny, with a concrete worked example showing why scale, objective, and emergent behaviour all matter.</description>
     <category>NLP</category>
   </item>
   <item>

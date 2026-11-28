@@ -2,14 +2,14 @@
   "posts": [
     {
       "slug": "defining-large-language-model",
-      "title": "A Practical Definition of a Large Language Model",
-      "excerpt": "A working definition of large language models that holds up under scrutiny, built from mechanism rather than marketing.",
+      "title": "A Practical Definition of a Large Language Model That Survives Scrutiny",
+      "excerpt": "A working definition of a large language model that holds up under scrutiny, with a concrete worked example showing why scale, objective, and emergent behaviour all matter.",
       "date": "2026-11-28",
-      "read_min": 5,
+      "read_min": 6,
       "tag": "NLP",
       "color": "a4",
       "thumb": "assets/blog/defining-large-language-model.png",
-      "thumb_alt": "Cover image for the article: A Practical Definition of a Large Language Model"
+      "thumb_alt": "Cover image for the article: A Practical Definition of a Large Language Model That Survives Scrutiny"
     },
     {
       "slug": "prompt-wording-sensitivity-testing",

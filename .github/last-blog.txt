@@ -1,1 +1,1 @@
-2026-11-28T20:01:28Z slug=defining-large-language-model words=956 title="A Practical Definition of a Large Language Model"
+2026-11-28T20:02:24Z slug=defining-large-language-model words=1164 title="A Practical Definition of a Large Language Model That Survives Scrutiny"
