@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Practical Definition of a Large Language Model | Muhammad Jahanzaib Awan</title>
+<meta name="description" content="What actually makes a language model large and what the word model is doing. A precise, practical definition that survives follow-up questions.">
+<meta name="author" content="Muhammad Jahanzaib Awan">
+<meta name="keywords" content="large language models, LLM definition, transformer architecture, next token prediction, model scale, machine learning fundamentals, NLP concepts, Jahanzaib, Jahanzaib Awan, Muhammad Jahanzaib, Muhammad Jahanzaib Awan">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-11-28">
+<meta property="og:site_name" content="Muhammad Jahanzaib Awan">
+<meta property="og:title" content="A Practical Definition of a Large Language Model">
+<meta property="og:description" content="What actually makes a language model large and what the word model is doing. A precise, practical definition that survives follow-up questions.">
+<meta property="og:image" content="https://jahanzaibawan.com/assets/blog/defining-large-language-model.png">
+<meta property="og:url" content="https://jahanzaibawan.com/blog/defining-large-language-model.html">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A Practical Definition of a Large Language Model">
+<meta name="twitter:image" content="https://jahanzaibawan.com/assets/blog/defining-large-language-model.png">
+<link rel="canonical" href="https://jahanzaibawan.com/blog/defining-large-language-model.html">
+<link rel="alternate" type="application/rss+xml" title="Muhammad Jahanzaib Awan — Writing" href="https://jahanzaibawan.com/feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2306060a'/%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%2334d399' stroke-width='3'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='800' fill='%23f6f6f8' text-anchor='middle'%3EMJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "A Practical Definition of a Large Language Model",
+  "description": "What actually makes a language model large and what the word model is doing. A precise, practical definition that survives follow-up questions.",
+  "url": "https://jahanzaibawan.com/blog/defining-large-language-model.html",
+  "image": "https://jahanzaibawan.com/assets/blog/defining-large-language-model.png",
+  "datePublished": "2026-11-28",
+  "dateModified": "2026-11-28",
+  "inLanguage": "en-GB",
+  "author": { "@type": "Person", "@id": "https://jahanzaibawan.com/#person", "name": "Muhammad Jahanzaib Awan", "alternateName": ["Jahanzaib", "Jahanzaib Awan", "Muhammad Jahanzaib"], "url": "https://jahanzaibawan.com/", "sameAs": ["https://www.linkedin.com/in/muhammad-jahanzaib-awan", "https://github.com/muhammad-jahanzaib007"] },
+  "publisher": { "@type": "Person", "@id": "https://jahanzaibawan.com/#person", "name": "Muhammad Jahanzaib Awan" },
+  "mainEntityOfPage": "https://jahanzaibawan.com/blog/defining-large-language-model.html",
+  "isPartOf": { "@type": "Blog", "@id": "https://jahanzaibawan.com/blog.html#blog" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jahanzaibawan.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Writing", "item": "https://jahanzaibawan.com/blog.html" },
+    { "@type": "ListItem", "position": 3, "name": "A Practical Definition of a Large Language Model", "item": "https://jahanzaibawan.com/blog/defining-large-language-model.html" }
+  ]
+}
+</script>
+</head>
+<body style="--hc:var(--a4)">
+<a class="skip" href="#main">Skip to content</a>
+<div id="prog"></div><div class="aurora"><b></b><b></b><b></b></div><div class="grain"></div><div id="glow"></div>
+<nav aria-label="Primary"><div class="bar"><a class="brand" href="../index.html"><span class="d"></span>Jahanzaib Awan</a><button class="menubtn" id="menubtn" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><div class="navlinks"><a href="../index.html#work">Work</a><a href="../about.html">About</a><a href="../blog.html">Writing</a><a href="../index.html#contact">Contact</a></div></div></nav>
+
+<div class="wrap narrow" id="main">
+  <div class="phero">
+    <a class="back" href="../blog.html">← All writing</a>
+    <div class="tag">NLP · 5 min read · 28 Nov 2026</div>
+    <h1>A Practical Definition of a Large Language Model</h1>
+    <p class="lede">Most definitions of an LLM collapse under a single follow-up question. Here is one built to survive scrutiny.</p>
+  </div>
+
+  <img src="../assets/blog/defining-large-language-model.png" alt="Cover image for the article: A Practical Definition of a Large Language Model" style="width:100%;height:auto;border-radius:14px;border:1px solid var(--line2);margin:6px 0 20px;display:block">
+
+<section class='psec reveal'><h2>Why the obvious definition fails</h2><p>Ask someone to define a large language model and you will usually get something like: a big neural network trained on a huge amount of text that can generate human-like language. It sounds fine until you push on it. How big is big? GPT-2 had a few hundred million parameters and was called large at the time; models a thousand times larger now share the same label. How much text counts as huge? And does generating human-like language actually distinguish an LLM from a well-tuned Markov chain, which also strings together plausible-sounding words without anyone calling it a language model in the modern sense?</p><p>The definition fails because it describes the outcome rather than the mechanism. Saying a model produces human-like text tells you what it does on a good day, not what it is. A useful definition should let you look at an unfamiliar system, inspect how it is built and trained, and decide with confidence whether it qualifies, independent of how impressive its outputs happen to be. That is the bar I want to clear here.</p></section><section class='psec reveal'><h2>Building the definition from mechanism, not marketing</h2><p>Strip away scale and hype and you are left with three load-bearing components. First, the training objective: the model learns to predict the next token in a sequence given everything before it, or in some variants, to fill in masked spans. This is self-supervised; the labels come free from the text itself, which is precisely why training can scale to enormous corpora without manual annotation. Second, the architecture: in practice this means a transformer, using self-attention so that every token's representation can be informed by every other token in the context, regardless of distance. This is what replaced the recency bias of recurrent networks and made long-range dependencies tractable. Third, the representation of language: text is broken into subword tokens, so the model operates over a vocabulary of word pieces rather than whole words or raw characters, which lets it handle rare words and new morphology gracefully.</p><p>Put together: a large language model is a transformer-based neural network, trained via self-supervised next-token (or masked-token) prediction on a large, diverse text corpus, operating over a subword vocabulary, at a parameter and data scale sufficient to produce general-purpose, transferable language representations rather than narrow, task-specific ones. That last clause is doing real work, and it is the part most casual definitions skip entirely.</p><p>Consider two systems. System A is a transformer with eighty million parameters trained only on customer support tickets to classify sentiment. System B is a transformer with seven billion parameters trained on a broad mixture of web text, books and code, used afterwards for translation, summarisation and question answering without retraining. Both are transformers trained with gradient descent. Only System B earns the label large language model, not because seven billion is a magic number but because its training objective and data diversity produced representations general enough to transfer across tasks it never saw labelled examples for. Scale matters here only instrumentally: it is the mechanism that makes generality possible, not the definition itself.</p></section><figure style='margin:24px 0'><img src='../assets/blog/body/defining-large-language-model-1.jpg' alt='server room data center' loading='lazy' style='width:100%;height:auto;border-radius:12px;border:1px solid var(--line2);display:block'></figure><section class='psec reveal'><h2>Where the definition gets tested</h2><p>A definition only earns its keep when it resolves edge cases rather than creating new arguments. Take a seven-billion-parameter model fine-tuned exclusively on legal contracts until it can do nothing else well. Is it still an LLM? Under this definition, yes: the fine-tuning changes its weights and narrows its typical use, but it retains the architecture, the pretraining objective it was built on, and the latent general-purpose representations underneath. The question of whether it behaves like a narrow specialist tool in deployment is a separate, equally important question about fitness for purpose, not about category membership.</p><p>Now take a retrieval-augmented system that bolts a search index onto a small two-hundred-million-parameter transformer, and whose impressive outputs come mostly from the retrieved documents rather than the model's own parameters. This definition correctly flags that the underlying model may be too small and too narrowly trained to count as large on its own merits, even though the overall product looks capable. This is exactly the kind of distinction that matters for anyone evaluating a system honestly: you want to know what capability lives in the weights versus what capability is borrowed from an external index, because they fail differently, scale differently, and should be benchmarked differently.</p><p>This also exposes why pure parameter counts are a poor proxy on their own. A ten-billion-parameter model trained on a narrow, repetitive corpus of one genre will generalise worse than a three-billion-parameter model trained on a genuinely diverse mixture, even though the smaller one loses on a leaderboard that only reports parameter count. If you are choosing a baseline for a research project or a comparison table, this is the trap: matching on size without matching on data diversity and training objective produces a comparison that looks rigorous and is not.</p></section><section class='psec reveal'><h2>The practical takeaway</h2><p>When you next read a claim about what an LLM can or cannot do, run it through three questions: what objective was it trained on, what architecture is doing the computation, and is the model's own representation doing the generalising, or is something external, like a retrieval system or a hardcoded rule set, doing the heavy lifting. A definition that cannot answer these for a borderline case is not a definition, it is a slogan.</p><p>For anyone building or evaluating these systems, this has a direct, unglamorous consequence: always separate the contribution of the base model from the contribution of the scaffolding around it, whether that scaffolding is retrieval, prompting tricks, or fine-tuning data. Report them separately. It is the difference between an honest ablation and a demo that looks good once and fails under any scrutiny at all.</p></section><figure style='margin:24px 0'><img src='../assets/blog/body/defining-large-language-model-2.jpg' alt='open book pages close up' loading='lazy' style='width:100%;height:auto;border-radius:12px;border:1px solid var(--line2);display:block'></figure>
+
+  <div class="pnav">
+    <a href="../blog.html">← All writing</a>
+    <a href="../index.html#work">See the project case studies →</a>
+  </div>
+</div>
+
+<footer>© 2026 Muhammad Jahanzaib Awan, AI / Machine Learning Engineer &amp; Data Scientist, Leicester, UK · <a href="https://www.linkedin.com/in/muhammad-jahanzaib-awan" rel="me noopener" target="_blank">LinkedIn</a> · <a href="https://github.com/muhammad-jahanzaib007" rel="me noopener" target="_blank">GitHub</a></footer>
+<div id="toast"></div>
+<script src="../app.js"></script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2787df95dbb546388bbf0bac8f5cb230"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>

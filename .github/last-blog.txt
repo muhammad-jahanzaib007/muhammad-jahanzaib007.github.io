@@ -1,1 +1,1 @@
-2026-11-28T08:01:55Z slug=prompt-wording-sensitivity-testing words=1053 title="Why Prompt Wording Changes Outputs More Than You'd Think"
+2026-11-28T20:01:28Z slug=defining-large-language-model words=956 title="A Practical Definition of a Large Language Model"

@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "slug": "defining-large-language-model",
+      "title": "A Practical Definition of a Large Language Model",
+      "excerpt": "A working definition of large language models that holds up under scrutiny, built from mechanism rather than marketing.",
+      "date": "2026-11-28",
+      "read_min": 5,
+      "tag": "NLP",
+      "color": "a4",
+      "thumb": "assets/blog/defining-large-language-model.png",
+      "thumb_alt": "Cover image for the article: A Practical Definition of a Large Language Model"
+    },
+    {
       "slug": "prompt-wording-sensitivity-testing",
       "title": "Why Prompt Wording Changes Outputs More Than You'd Think",
       "excerpt": "Rewording a prompt can swing accuracy by double digits. I explain why, and how to build a small, honest test to measure prompt sensitivity.",
