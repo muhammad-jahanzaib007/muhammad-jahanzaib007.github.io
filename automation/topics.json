@@ -1,6 +1,5 @@
 {
   "queue": [
-    "The honest difference between supervised, unsupervised, and reinforcement learning, with one example each",
     "How to tell if a model evaluation job advert actually means research, not QA",
     "The difference between evaluating a model and testing software, explained with one example",
     "NLP practitioner certificates versus NLP engineering roles: two fields sharing one acronym",
@@ -328,6 +327,7 @@
     "What changes inside a transformer during instruction tuning, shown layer by layer",
     "Why prompt wording changes outputs more than people expect, and how to test it",
     "A practical definition of a large language model that survives scrutiny",
-    "Why 'machine learning model' and 'algorithm' are not the same thing, despite common use"
+    "Why 'machine learning model' and 'algorithm' are not the same thing, despite common use",
+    "The honest difference between supervised, unsupervised, and reinforcement learning, with one example each"
   ]
 }

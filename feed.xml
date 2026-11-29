@@ -8,6 +8,14 @@
   <language>en-gb</language>
   <lastBuildDate>Sun, 29 Nov 2026 09:00:00 +0000</lastBuildDate>
   <item>
+    <title>Supervised, Unsupervised, and Reinforcement Learning, Honestly</title>
+    <link>https://jahanzaibawan.com/blog/supervised-unsupervised-reinforcement-learning.html</link>
+    <guid isPermaLink="true">https://jahanzaibawan.com/blog/supervised-unsupervised-reinforcement-learning.html</guid>
+    <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+    <description>A plain, honest comparison of supervised, unsupervised, and reinforcement learning, each explained through a single concrete example.</description>
+    <category>Machine Learning</category>
+  </item>
+  <item>
     <title>Why a Machine Learning Model Is Not an Algorithm</title>
     <link>https://jahanzaibawan.com/blog/model-vs-algorithm.html</link>
     <guid isPermaLink="true">https://jahanzaibawan.com/blog/model-vs-algorithm.html</guid>
@@ -158,14 +166,6 @@
     <pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
     <description>Tracing one sentence through a multi-head attention block, step by step, with concrete numbers and no hand-waving.</description>
     <category>Deep Learning</category>
-  </item>
-  <item>
-    <title>Spotting a Real MLOps Certification Versus a Checklist</title>
-    <link>https://jahanzaibawan.com/blog/genuine-mlops-certification-checklist.html</link>
-    <guid isPermaLink="true">https://jahanzaibawan.com/blog/genuine-mlops-certification-checklist.html</guid>
-    <pubDate>Thu, 19 Nov 2026 09:00:00 +0000</pubDate>
-    <description>Most MLOps certificates test whether you can follow slides, not whether you can run a pipeline under real failure conditions. Here is how to spot the difference.</description>
-    <category>MLOps</category>
   </item>
 </channel>
 </rss>

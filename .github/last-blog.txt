@@ -1,1 +1,1 @@
-2026-11-29T08:02:31Z slug=model-vs-algorithm words=1063 title="Why a Machine Learning Model Is Not an Algorithm"
+2026-11-29T20:03:57Z slug=supervised-unsupervised-reinforcement-learning words=1096 title="Supervised, Unsupervised, and Reinforcement Learning, Honestly"

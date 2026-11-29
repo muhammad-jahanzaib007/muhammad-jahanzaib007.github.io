@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "slug": "supervised-unsupervised-reinforcement-learning",
+      "title": "Supervised, Unsupervised, and Reinforcement Learning, Honestly",
+      "excerpt": "A plain, honest comparison of supervised, unsupervised, and reinforcement learning, each explained through a single concrete example.",
+      "date": "2026-11-29",
+      "read_min": 5,
+      "tag": "Machine Learning",
+      "color": "a6",
+      "thumb": "assets/blog/supervised-unsupervised-reinforcement-learning.png",
+      "thumb_alt": "Cover image for the article: Supervised, Unsupervised, and Reinforcement Learning, Honestly"
+    },
+    {
       "slug": "model-vs-algorithm",
       "title": "Why a Machine Learning Model Is Not an Algorithm",
       "excerpt": "An algorithm is a recipe; a model is what the recipe produces when fed data. Mixing the two up causes real confusion in evaluation and deployment.",
