@@ -8,12 +8,12 @@
   <language>en-gb</language>
   <lastBuildDate>Sun, 29 Nov 2026 09:00:00 +0000</lastBuildDate>
   <item>
-    <title>Why a Model and an Algorithm Are Not the Same Thing</title>
-    <link>https://jahanzaibawan.com/blog/model-vs-algorithm-difference.html</link>
-    <guid isPermaLink="true">https://jahanzaibawan.com/blog/model-vs-algorithm-difference.html</guid>
+    <title>Why a Machine Learning Model Is Not an Algorithm</title>
+    <link>https://jahanzaibawan.com/blog/model-vs-algorithm.html</link>
+    <guid isPermaLink="true">https://jahanzaibawan.com/blog/model-vs-algorithm.html</guid>
     <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
-    <description>&#x27;Algorithm&#x27; and &#x27;model&#x27; get used interchangeably, but conflating them obscures where learning, evaluation, and risk actually live in a project.</description>
-    <category>Fundamentals</category>
+    <description>An algorithm is a recipe; a model is what the recipe produces when fed data. Mixing the two up causes real confusion in evaluation and deployment.</description>
+    <category>Evaluation</category>
   </item>
   <item>
     <title>A Practical Definition of a Large Language Model That Survives Scrutiny</title>

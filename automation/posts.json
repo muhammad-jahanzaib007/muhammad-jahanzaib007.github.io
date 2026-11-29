@@ -1,15 +1,15 @@
 {
   "posts": [
     {
-      "slug": "model-vs-algorithm-difference",
-      "title": "Why a Model and an Algorithm Are Not the Same Thing",
-      "excerpt": "'Algorithm' and 'model' get used interchangeably, but conflating them obscures where learning, evaluation, and risk actually live in a project.",
+      "slug": "model-vs-algorithm",
+      "title": "Why a Machine Learning Model Is Not an Algorithm",
+      "excerpt": "An algorithm is a recipe; a model is what the recipe produces when fed data. Mixing the two up causes real confusion in evaluation and deployment.",
       "date": "2026-11-29",
       "read_min": 5,
-      "tag": "Fundamentals",
+      "tag": "Evaluation",
       "color": "a5",
-      "thumb": "assets/blog/model-vs-algorithm-difference.png",
-      "thumb_alt": "Cover image for the article: Why a Model and an Algorithm Are Not the Same Thing"
+      "thumb": "assets/blog/model-vs-algorithm.png",
+      "thumb_alt": "Cover image for the article: Why a Machine Learning Model Is Not an Algorithm"
     },
     {
       "slug": "defining-large-language-model",

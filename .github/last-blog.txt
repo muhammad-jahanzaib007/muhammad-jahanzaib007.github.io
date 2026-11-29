@@ -1,1 +1,1 @@
-2026-11-29T08:01:26Z slug=model-vs-algorithm-difference words=1059 title="Why a Model and an Algorithm Are Not the Same Thing"
+2026-11-29T08:02:31Z slug=model-vs-algorithm words=1063 title="Why a Machine Learning Model Is Not an Algorithm"
