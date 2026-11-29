@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why a Model and an Algorithm Are Not the Same Thing | Muhammad Jahanzaib Awan</title>
+<meta name="description" content="A clear explanation of why machine learning models and algorithms are different things, with a worked example showing why the distinction matters in practice.">
+<meta name="author" content="Muhammad Jahanzaib Awan">
+<meta name="keywords" content="machine learning model, algorithm, model vs algorithm, linear regression, gradient descent, model parameters, hyperparameters, machine learning basics, Jahanzaib, Jahanzaib Awan, Muhammad Jahanzaib, Muhammad Jahanzaib Awan">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-11-29">
+<meta property="og:site_name" content="Muhammad Jahanzaib Awan">
+<meta property="og:title" content="Why a Model and an Algorithm Are Not the Same Thing">
+<meta property="og:description" content="A clear explanation of why machine learning models and algorithms are different things, with a worked example showing why the distinction matters in practice.">
+<meta property="og:image" content="https://jahanzaibawan.com/assets/blog/model-vs-algorithm-difference.png">
+<meta property="og:url" content="https://jahanzaibawan.com/blog/model-vs-algorithm-difference.html">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why a Model and an Algorithm Are Not the Same Thing">
+<meta name="twitter:image" content="https://jahanzaibawan.com/assets/blog/model-vs-algorithm-difference.png">
+<link rel="canonical" href="https://jahanzaibawan.com/blog/model-vs-algorithm-difference.html">
+<link rel="alternate" type="application/rss+xml" title="Muhammad Jahanzaib Awan — Writing" href="https://jahanzaibawan.com/feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2306060a'/%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%2334d399' stroke-width='3'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='800' fill='%23f6f6f8' text-anchor='middle'%3EMJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Why a Model and an Algorithm Are Not the Same Thing",
+  "description": "A clear explanation of why machine learning models and algorithms are different things, with a worked example showing why the distinction matters in practice.",
+  "url": "https://jahanzaibawan.com/blog/model-vs-algorithm-difference.html",
+  "image": "https://jahanzaibawan.com/assets/blog/model-vs-algorithm-difference.png",
+  "datePublished": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "inLanguage": "en-GB",
+  "author": { "@type": "Person", "@id": "https://jahanzaibawan.com/#person", "name": "Muhammad Jahanzaib Awan", "alternateName": ["Jahanzaib", "Jahanzaib Awan", "Muhammad Jahanzaib"], "url": "https://jahanzaibawan.com/", "sameAs": ["https://www.linkedin.com/in/muhammad-jahanzaib-awan", "https://github.com/muhammad-jahanzaib007"] },
+  "publisher": { "@type": "Person", "@id": "https://jahanzaibawan.com/#person", "name": "Muhammad Jahanzaib Awan" },
+  "mainEntityOfPage": "https://jahanzaibawan.com/blog/model-vs-algorithm-difference.html",
+  "isPartOf": { "@type": "Blog", "@id": "https://jahanzaibawan.com/blog.html#blog" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jahanzaibawan.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Writing", "item": "https://jahanzaibawan.com/blog.html" },
+    { "@type": "ListItem", "position": 3, "name": "Why a Model and an Algorithm Are Not the Same Thing", "item": "https://jahanzaibawan.com/blog/model-vs-algorithm-difference.html" }
+  ]
+}
+</script>
+</head>
+<body style="--hc:var(--a5)">
+<a class="skip" href="#main">Skip to content</a>
+<div id="prog"></div><div class="aurora"><b></b><b></b><b></b></div><div class="grain"></div><div id="glow"></div>
+<nav aria-label="Primary"><div class="bar"><a class="brand" href="../index.html"><span class="d"></span>Jahanzaib Awan</a><button class="menubtn" id="menubtn" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><div class="navlinks"><a href="../index.html#work">Work</a><a href="../about.html">About</a><a href="../blog.html">Writing</a><a href="../index.html#contact">Contact</a></div></div></nav>
+
+<div class="wrap narrow" id="main">
+  <div class="phero">
+    <a class="back" href="../blog.html">← All writing</a>
+    <div class="tag">Fundamentals · 5 min read · 29 Nov 2026</div>
+    <h1>Why a Model and an Algorithm Are Not the Same Thing</h1>
+    <p class="lede">People say &#x27;algorithm&#x27; when they mean &#x27;model&#x27;, and the mix-up is not just pedantry. It hides where the real work in machine learning actually happens.</p>
+  </div>
+
+  <img src="../assets/blog/model-vs-algorithm-difference.png" alt="Cover image for the article: Why a Model and an Algorithm Are Not the Same Thing" style="width:100%;height:auto;border-radius:14px;border:1px solid var(--line2);margin:6px 0 20px;display:block">
+
+<section class='psec reveal'><h2>A sloppy habit with real consequences</h2><p>I hear it in meetings, in news articles, and sometimes in my own early drafts: 'the algorithm decided to reject the loan application' or 'the algorithm is biased'. Nearly always, what is meant is the <em>model</em>, not the algorithm. This is not pedantry for its own sake. The two words point to different objects, produced at different stages, with different failure modes, and collapsing them into one makes it harder to reason about what actually went wrong when a system behaves badly.</p><p>An algorithm is a general, reusable procedure. It is a finite sequence of steps that takes an input and produces an output, and it does the same thing every time you run it on the same input, regardless of the data it has seen before. Linear regression's ordinary least squares solution, gradient descent, the backpropagation rule, the CART splitting procedure for decision trees: these are algorithms. You can write them down in pseudocode without reference to any particular dataset.</p><p>A model, by contrast, is the specific, learned artefact that comes out the other end once an algorithm has been run on training data. It is a set of fitted parameters: the weights in a neural network, the coefficients in a regression, the split thresholds and leaf values in a tree. The model is what you save to disk, load into production, and use to make predictions. The algorithm is the recipe; the model is the dish.</p></section><section class='psec reveal'><h2>A worked example to make it concrete</h2><p>Suppose I want to predict house prices from square footage using simple linear regression. The <strong>algorithm</strong> here is ordinary least squares: given a set of (x, y) pairs, find the slope and intercept that minimise the sum of squared residuals. This algorithm is identical whether I apply it to housing data in Leicester, exam scores in Manchester, or sensor readings from a factory. It makes no reference to houses at all.</p><p>Now I feed it 500 property records. It crunches through the maths and returns, say, an intercept of 42,000 and a slope of 310. That specific pair of numbers, price equals 42,000 plus 310 times square footage, is the <strong>model</strong>. If I retrain on a different 500 properties from a different city, the same algorithm will almost certainly hand back different numbers: perhaps an intercept of 61,000 and a slope of 275. Same algorithm, two entirely different models, because the data differed.</p><p>This distinction matters enormously when something goes wrong. If my model systematically overpredicts prices for small flats, the fix is very unlikely to be 'use a different algorithm'. Ordinary least squares is not broken; it did exactly what it was designed to do given the data it was shown. The fix is almost always about the data: perhaps small flats are under-represented in the training set, perhaps there is a nonlinear relationship that a straight line cannot capture, or perhaps an important feature such as location is missing. Blaming 'the algorithm' sends you looking in the wrong place entirely.</p><p>The same logic applies to a gradient-boosted tree or a neural network. The learning algorithm (gradient boosting, stochastic gradient descent with backpropagation) is a well-studied, generic procedure that behaves predictably in the mathematical sense. The model is the particular configuration of splits or weights that procedure happened to converge to on your particular dataset, with your particular choice of hyperparameters and your particular random seed. Two data scientists using the exact same algorithm on the exact same data can still end up with slightly different models if they use different initialisations, which is itself a clue that 'the algorithm' and 'the model' cannot be the same thing.</p></section><figure style='margin:24px 0'><img src='../assets/blog/body/model-vs-algorithm-difference-1.jpg' alt='whiteboard with linear regression graph' loading='lazy' style='width:100%;height:auto;border-radius:12px;border:1px solid var(--line2);display:block'></figure><section class='psec reveal'><h2>Why this confusion causes practical harm</h2><p>When journalists or policymakers say an algorithm is biased, they are usually describing a property of a trained model evaluated on a particular population, not a flaw baked into the underlying mathematical procedure. A decision tree learning algorithm has no opinion about protected characteristics. A model trained with it can absolutely encode discriminatory patterns if the training data reflects historical discrimination. Conflating the two makes the proposed fix vague ('replace the algorithm') when the actual remedy needs to target data collection, labelling, feature choice, or the objective function being optimised during training.</p><p>This confusion also muddies conversations about reproducibility, something I think about constantly given how often published results fail to replicate cleanly. If I report that 'my algorithm achieved 91 percent accuracy', that sentence is almost meaningless on its own. Accuracy is a property of a specific trained model evaluated on a specific held-out test set. The same algorithm, run with a different train-test split, different feature engineering, or a different random seed, can easily produce a model that scores 86 percent or 94 percent on the same underlying task. Precision in language forces precision in reporting: say which model, trained on which data, evaluated on which split, and the number becomes meaningful rather than decorative.</p><p>There is a useful parallel with hyperparameters, which sit awkwardly between the two concepts. Choices like learning rate, tree depth, or regularisation strength are not learned by the algorithm from data; they are set beforehand, often by the practitioner or by a search procedure. They shape how the algorithm behaves and therefore which model it ends up producing, but they are not part of the algorithm's fixed logic, nor are they part of the final model's learned parameters in the usual sense. Keeping algorithm, hyperparameters, and model as three distinct ideas, rather than two blurred ones, makes debugging and reporting considerably clearer.</p></section><section class='psec reveal'><h2>The practical takeaway</h2><p>Next time something in a machine learning system misbehaves, ask yourself which layer the problem sits in. If the learning procedure itself is mathematically unsound, that is an algorithmic problem, and it is genuinely rare once you are using established methods. Far more often, the issue lives in the model: the specific parameters learned from a specific dataset under specific settings. Getting into the habit of saying 'model' when you mean model, and reserving 'algorithm' for the reusable procedure, costs nothing and buys real clarity. It also forces a more honest question whenever results look good or bad: is this a property of the data, the training setup, or something baked into the method itself? That question only makes sense once you stop treating the two words as interchangeable.</p></section><figure style='margin:24px 0'><img src='../assets/blog/body/model-vs-algorithm-difference-2.jpg' alt='person analysing data on laptop with charts' loading='lazy' style='width:100%;height:auto;border-radius:12px;border:1px solid var(--line2);display:block'></figure>
+
+  <div class="pnav">
+    <a href="../blog.html">← All writing</a>
+    <a href="../index.html#work">See the project case studies →</a>
+  </div>
+</div>
+
+<footer>© 2026 Muhammad Jahanzaib Awan, AI / Machine Learning Engineer &amp; Data Scientist, Leicester, UK · <a href="https://www.linkedin.com/in/muhammad-jahanzaib-awan" rel="me noopener" target="_blank">LinkedIn</a> · <a href="https://github.com/muhammad-jahanzaib007" rel="me noopener" target="_blank">GitHub</a></footer>
+<div id="toast"></div>
+<script src="../app.js"></script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2787df95dbb546388bbf0bac8f5cb230"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>

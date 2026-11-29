@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "slug": "model-vs-algorithm-difference",
+      "title": "Why a Model and an Algorithm Are Not the Same Thing",
+      "excerpt": "'Algorithm' and 'model' get used interchangeably, but conflating them obscures where learning, evaluation, and risk actually live in a project.",
+      "date": "2026-11-29",
+      "read_min": 5,
+      "tag": "Fundamentals",
+      "color": "a5",
+      "thumb": "assets/blog/model-vs-algorithm-difference.png",
+      "thumb_alt": "Cover image for the article: Why a Model and an Algorithm Are Not the Same Thing"
+    },
+    {
       "slug": "defining-large-language-model",
       "title": "A Practical Definition of a Large Language Model That Survives Scrutiny",
       "excerpt": "A working definition of a large language model that holds up under scrutiny, with a concrete worked example showing why scale, objective, and emergent behaviour all matter.",
