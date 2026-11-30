@@ -2,14 +2,14 @@
   "posts": [
     {
       "slug": "evaluating-models-vs-testing-software",
-      "title": "Evaluating a Model Is Not the Same as Testing Software",
-      "excerpt": "Unit tests check that code behaves as specified. Model evaluation checks whether a guess generalises. One worked example shows why conflating them is dangerous.",
+      "title": "Evaluating a Model Is Not Testing Software",
+      "excerpt": "Unit tests check that code behaves as specified. Model evaluation checks that a guess generalises. They need different mindsets, and mixing them up is how broken models pass review.",
       "date": "2026-11-30",
-      "read_min": 6,
+      "read_min": 5,
       "tag": "Evaluation",
       "color": "a3",
       "thumb": "assets/blog/evaluating-models-vs-testing-software.png",
-      "thumb_alt": "Cover image for the article: Evaluating a Model Is Not the Same as Testing Software"
+      "thumb_alt": "Cover image for the article: Evaluating a Model Is Not Testing Software"
     },
     {
       "slug": "model-evaluation-research-or-qa",

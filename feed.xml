@@ -8,11 +8,11 @@
   <language>en-gb</language>
   <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0000</lastBuildDate>
   <item>
-    <title>Evaluating a Model Is Not the Same as Testing Software</title>
+    <title>Evaluating a Model Is Not Testing Software</title>
     <link>https://jahanzaibawan.com/blog/evaluating-models-vs-testing-software.html</link>
     <guid isPermaLink="true">https://jahanzaibawan.com/blog/evaluating-models-vs-testing-software.html</guid>
     <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
-    <description>Unit tests check that code behaves as specified. Model evaluation checks whether a guess generalises. One worked example shows why conflating them is dangerous.</description>
+    <description>Unit tests check that code behaves as specified. Model evaluation checks that a guess generalises. They need different mindsets, and mixing them up is how broken models pass review.</description>
     <category>Evaluation</category>
   </item>
   <item>
