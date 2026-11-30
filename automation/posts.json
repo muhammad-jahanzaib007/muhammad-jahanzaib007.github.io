@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "slug": "model-evaluation-research-vs-qa",
+      "title": "Model Evaluation Job Ads: Research or QA in Disguise",
+      "excerpt": "Some 'model evaluation' roles are genuine research; others are QA with a fancier title. I break down the signals that separate the two.",
+      "date": "2026-11-30",
+      "read_min": 5,
+      "tag": "Careers",
+      "color": "a2",
+      "thumb": "assets/blog/model-evaluation-research-vs-qa.png",
+      "thumb_alt": "Cover image for the article: Model Evaluation Job Ads: Research or QA in Disguise"
+    },
+    {
       "slug": "supervised-unsupervised-reinforcement-learning",
       "title": "Supervised, Unsupervised, and Reinforcement Learning, Honestly",
       "excerpt": "A plain, honest comparison of supervised, unsupervised, and reinforcement learning, each explained through a single concrete example.",

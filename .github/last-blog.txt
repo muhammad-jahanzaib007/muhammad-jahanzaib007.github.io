@@ -1,1 +1,1 @@
-2026-11-29T20:03:57Z slug=supervised-unsupervised-reinforcement-learning words=1096 title="Supervised, Unsupervised, and Reinforcement Learning, Honestly"
+2026-11-30T08:01:01Z slug=model-evaluation-research-vs-qa words=953 title="Model Evaluation Job Ads: Research or QA in Disguise"

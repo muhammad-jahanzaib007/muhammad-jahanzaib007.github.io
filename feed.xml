@@ -6,7 +6,15 @@
   <atom:link href="https://jahanzaibawan.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Short technical posts on machine learning, evaluation and data science.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sun, 29 Nov 2026 09:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Model Evaluation Job Ads: Research or QA in Disguise</title>
+    <link>https://jahanzaibawan.com/blog/model-evaluation-research-vs-qa.html</link>
+    <guid isPermaLink="true">https://jahanzaibawan.com/blog/model-evaluation-research-vs-qa.html</guid>
+    <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
+    <description>Some &#x27;model evaluation&#x27; roles are genuine research; others are QA with a fancier title. I break down the signals that separate the two.</description>
+    <category>Careers</category>
+  </item>
   <item>
     <title>Supervised, Unsupervised, and Reinforcement Learning, Honestly</title>
     <link>https://jahanzaibawan.com/blog/supervised-unsupervised-reinforcement-learning.html</link>
@@ -157,14 +165,6 @@
     <guid isPermaLink="true">https://jahanzaibawan.com/blog/positional-encodings-vs-recurrence.html</guid>
     <pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
     <description>Two ways to tell a model what comes before what: step-by-step recurrence, or injected positional signals. The difference shapes speed, memory, and what a model can actually learn.</description>
-    <category>Deep Learning</category>
-  </item>
-  <item>
-    <title>How a Multi-Head Attention Block Processes One Sentence</title>
-    <link>https://jahanzaibawan.com/blog/multi-head-attention-step-by-step.html</link>
-    <guid isPermaLink="true">https://jahanzaibawan.com/blog/multi-head-attention-step-by-step.html</guid>
-    <pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
-    <description>Tracing one sentence through a multi-head attention block, step by step, with concrete numbers and no hand-waving.</description>
     <category>Deep Learning</category>
   </item>
 </channel>
