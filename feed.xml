@@ -8,6 +8,14 @@
   <language>en-gb</language>
   <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0000</lastBuildDate>
   <item>
+    <title>Evaluating a Model Is Not the Same as Testing Software</title>
+    <link>https://jahanzaibawan.com/blog/evaluating-models-vs-testing-software.html</link>
+    <guid isPermaLink="true">https://jahanzaibawan.com/blog/evaluating-models-vs-testing-software.html</guid>
+    <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
+    <description>Unit tests check that code behaves as specified. Model evaluation checks whether a guess generalises. One worked example shows why conflating them is dangerous.</description>
+    <category>Evaluation</category>
+  </item>
+  <item>
     <title>Model Evaluation Job Adverts: Research or QA in Disguise</title>
     <link>https://jahanzaibawan.com/blog/model-evaluation-research-or-qa.html</link>
     <guid isPermaLink="true">https://jahanzaibawan.com/blog/model-evaluation-research-or-qa.html</guid>
@@ -157,14 +165,6 @@
     <guid isPermaLink="true">https://jahanzaibawan.com/blog/loss-function-gradients-toy-example.html</guid>
     <pubDate>Sat, 21 Nov 2026 09:00:00 +0000</pubDate>
     <description>A single-point worked example showing how squared error, absolute error, and a hinge-style loss hand the optimiser completely different gradients.</description>
-    <category>Deep Learning</category>
-  </item>
-  <item>
-    <title>Positional Encodings Versus Recurrence: Order Without Steps</title>
-    <link>https://jahanzaibawan.com/blog/positional-encodings-vs-recurrence.html</link>
-    <guid isPermaLink="true">https://jahanzaibawan.com/blog/positional-encodings-vs-recurrence.html</guid>
-    <pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
-    <description>Two ways to tell a model what comes before what: step-by-step recurrence, or injected positional signals. The difference shapes speed, memory, and what a model can actually learn.</description>
     <category>Deep Learning</category>
   </item>
 </channel>

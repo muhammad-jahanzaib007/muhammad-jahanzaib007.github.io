@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Evaluating a Model Is Not the Same as Testing Software | Muhammad Jahanzaib Awan</title>
+<meta name="description" content="A worked example showing why evaluating a machine learning model is fundamentally different from testing software, and what that means for trust and reproducibility.">
+<meta name="author" content="Muhammad Jahanzaib Awan">
+<meta name="keywords" content="model evaluation, software testing, machine learning, unit testing, data leakage, generalisation, validation, train test split, Jahanzaib, Jahanzaib Awan, Muhammad Jahanzaib, Muhammad Jahanzaib Awan">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="og:site_name" content="Muhammad Jahanzaib Awan">
+<meta property="og:title" content="Evaluating a Model Is Not the Same as Testing Software">
+<meta property="og:description" content="A worked example showing why evaluating a machine learning model is fundamentally different from testing software, and what that means for trust and reproducibility.">
+<meta property="og:image" content="https://jahanzaibawan.com/assets/blog/evaluating-models-vs-testing-software.png">
+<meta property="og:url" content="https://jahanzaibawan.com/blog/evaluating-models-vs-testing-software.html">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Evaluating a Model Is Not the Same as Testing Software">
+<meta name="twitter:image" content="https://jahanzaibawan.com/assets/blog/evaluating-models-vs-testing-software.png">
+<link rel="canonical" href="https://jahanzaibawan.com/blog/evaluating-models-vs-testing-software.html">
+<link rel="alternate" type="application/rss+xml" title="Muhammad Jahanzaib Awan — Writing" href="https://jahanzaibawan.com/feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2306060a'/%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%2334d399' stroke-width='3'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='800' fill='%23f6f6f8' text-anchor='middle'%3EMJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Evaluating a Model Is Not the Same as Testing Software",
+  "description": "A worked example showing why evaluating a machine learning model is fundamentally different from testing software, and what that means for trust and reproducibility.",
+  "url": "https://jahanzaibawan.com/blog/evaluating-models-vs-testing-software.html",
+  "image": "https://jahanzaibawan.com/assets/blog/evaluating-models-vs-testing-software.png",
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "inLanguage": "en-GB",
+  "author": { "@type": "Person", "@id": "https://jahanzaibawan.com/#person", "name": "Muhammad Jahanzaib Awan", "alternateName": ["Jahanzaib", "Jahanzaib Awan", "Muhammad Jahanzaib"], "url": "https://jahanzaibawan.com/", "sameAs": ["https://www.linkedin.com/in/muhammad-jahanzaib-awan", "https://github.com/muhammad-jahanzaib007"] },
+  "publisher": { "@type": "Person", "@id": "https://jahanzaibawan.com/#person", "name": "Muhammad Jahanzaib Awan" },
+  "mainEntityOfPage": "https://jahanzaibawan.com/blog/evaluating-models-vs-testing-software.html",
+  "isPartOf": { "@type": "Blog", "@id": "https://jahanzaibawan.com/blog.html#blog" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jahanzaibawan.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Writing", "item": "https://jahanzaibawan.com/blog.html" },
+    { "@type": "ListItem", "position": 3, "name": "Evaluating a Model Is Not the Same as Testing Software", "item": "https://jahanzaibawan.com/blog/evaluating-models-vs-testing-software.html" }
+  ]
+}
+</script>
+</head>
+<body style="--hc:var(--a3)">
+<a class="skip" href="#main">Skip to content</a>
+<div id="prog"></div><div class="aurora"><b></b><b></b><b></b></div><div class="grain"></div><div id="glow"></div>
+<nav aria-label="Primary"><div class="bar"><a class="brand" href="../index.html"><span class="d"></span>Jahanzaib Awan</a><button class="menubtn" id="menubtn" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><div class="navlinks"><a href="../index.html#work">Work</a><a href="../about.html">About</a><a href="../blog.html">Writing</a><a href="../index.html#contact">Contact</a></div></div></nav>
+
+<div class="wrap narrow" id="main">
+  <div class="phero">
+    <a class="back" href="../blog.html">← All writing</a>
+    <div class="tag">Evaluation · 6 min read · 30 Nov 2026</div>
+    <h1>Evaluating a Model Is Not the Same as Testing Software</h1>
+    <p class="lede">Software testing asks whether code does what it was told. Model evaluation asks whether a statistical guess generalises to the world. Confusing the two leads to false confidence.</p>
+  </div>
+
+  <img src="../assets/blog/evaluating-models-vs-testing-software.png" alt="Cover image for the article: Evaluating a Model Is Not the Same as Testing Software" style="width:100%;height:auto;border-radius:14px;border:1px solid var(--line2);margin:6px 0 20px;display:block">
+
+<section class='psec reveal'><h2>Two Kinds of Correctness</h2><p>When I write a function that sorts a list, I can prove, with reasonable confidence, that it works. I feed it known inputs, check the outputs against expected values, and if every assertion passes, I can say the function is correct for the cases I tested and, by extension, for the general class of inputs those cases represent. Software testing rests on a quiet assumption: the system under test has a specification, and correctness means matching that specification. A sorted list either is sorted or it is not. There is no ambiguity about what success looks like.</p><p>Evaluating a machine learning model is a different kind of exercise, even though it looks superficially similar. We still write assertions, still compare outputs to expected values, still compute pass or fail style numbers. But there is no specification in the software sense. A model that predicts whether a loan applicant will default is not implementing a known function; it is approximating a relationship that exists in the world, one we only have partial, noisy access to through a sample of historical data. Evaluation is not asking did the code do what it was told. It is asking will this guess hold up on cases we have never seen, drawn from a distribution we do not fully understand.</p><p>This distinction sounds academic until it changes how you design your checks. Software tests are deterministic and exhaustive in intent: you want to cover every branch, every edge case, every boundary condition, and once covered, the result should not change tomorrow. Model evaluation is sampling-based and inherently incomplete: you can never cover every possible input, so you are always making an inference about a population from a sample, and that inference can be wrong even when every number you computed is correct.</p></section><section class='psec reveal'><h2>A Worked Example: The Spam Filter</h2><p>Suppose I build a spam filter and I have a test set of one thousand emails, four hundred spam and six hundred legitimate. I run the model and it gets 920 correct, for 92 percent accuracy. In software testing terms, this would be like running 1,000 unit tests and passing 920 of them: respectable, but I would want to know which 80 failed and why, then fix the code so all 1,000 pass. That is a reasonable instinct for software because the failures are deterministic bugs waiting to be found and patched.</p><p>With the spam filter, that instinct is misleading. First, 92 percent accuracy on an imbalanced set (60 percent legitimate) is not obviously good: a model that labels everything as legitimate would score 60 percent, and a model that is only slightly smarter than that baseline can still look impressive on accuracy alone. So the very first move in evaluation, unlike testing, is to ask what performance a trivial or naive baseline achieves, because the raw number means nothing in isolation. A unit test does not need a baseline; 920 out of 1,000 passing tests is just 80 bugs. A model's 92 percent might be barely better than guessing the majority class, and you would not know that without computing the baseline explicitly.</p><p>Second, and more importantly, those 1,000 emails are a sample. If I retrain the exact same model on a slightly different sample of 1,000 emails from the same underlying source, I might get 90 percent, or 94 percent. That spread is not a bug; it is sampling variance, and it means a single accuracy figure is really an estimate with an implicit, often unreported, margin of error. In software testing, running the same test suite twice on unchanged code gives you the same result, bar flakiness, which we treat as a defect in the test itself. In model evaluation, variation across resamples is not a defect, it is the expected behaviour of any estimate built from finite data, and failing to measure or acknowledge that variance is itself the methodological error.</p><p>Third, suppose three of those emails that the model got wrong also happened to be present, in near-identical form, in the training data, perhaps because the dataset had duplicates or because similar marketing templates appeared in both splits. In software testing, reusing a known-good case in your test suite is fine, even encouraged, because the specification does not change. In model evaluation, if training and test data overlap, you are no longer measuring generalisation; you are measuring memorisation, and that 92 percent could collapse to 70 percent the moment the model meets genuinely unseen email. This is the leakage problem, and it has no clean analogue in conventional software testing because software testing does not have a concept of the system having 'seen' the test cases before in a way that changes its internal state.</p></section><figure style='margin:24px 0'><img src='../assets/blog/body/evaluating-models-vs-testing-software-1.jpg' alt='laptop screen with data charts' loading='lazy' style='width:100%;height:auto;border-radius:12px;border:1px solid var(--line2);display:block'></figure><section class='psec reveal'><h2>Why the Difference Matters in Practice</h2><p>Once you see evaluation as estimation rather than verification, several practices stop looking like optional extras and start looking mandatory. Reporting a single accuracy number without a baseline is like reporting that a bridge held a test load without saying how much a reasonable bridge should hold. Reporting a single number without any measure of variance, such as a result across multiple folds or seeds, is like reporting a measurement without an uncertainty estimate: in engineering disciplines outside software, nobody would accept that.</p><p>It also changes how you think about failure. In software testing, a failing test points you towards a specific line of code to fix. In model evaluation, a disappointing result is diagnostic in a much vaguer sense: it might mean the features are insufficient, the data is mislabelled, the distribution has shifted between training and deployment, or the model class is simply too weak. There is rarely a single line to patch. You often have to re-examine the data itself, not just the code that processes it, and that requires a different mindset: suspicion of your own dataset, not just your own logic.</p><p>Finally, the stakes of leakage deserve repeating because it is the single most common way evaluation masquerades as something more rigorous than it is. Any process that lets information from the test set influence training, whether through duplicate records, shared preprocessing statistics computed on the full dataset, or features that encode the target indirectly, inflates your number and tells you nothing true about generalisation. A clean split, ideally one that respects natural groupings in the data such as time, user, or source document, is the closest thing model evaluation has to a controlled experiment, and it deserves the same care a software engineer gives to isolating a unit test from external state.</p><p>The practical takeaway is simple to state and easy to forget under deadline pressure: before trusting a number, ask what it is being compared against, how much it would vary if the data were resampled, and whether the model could have seen anything resembling the test cases before. Software testing asks whether the code matches the specification. Model evaluation asks whether a number, built from a finite and imperfect sample, tells you anything honest about the future. Those are different questions, and no amount of passing tests will answer the second one for you.</p></section>
+
+  <div class="pnav">
+    <a href="../blog.html">← All writing</a>
+    <a href="../index.html#work">See the project case studies →</a>
+  </div>
+</div>
+
+<footer>© 2026 Muhammad Jahanzaib Awan, AI / Machine Learning Engineer &amp; Data Scientist, Leicester, UK · <a href="https://www.linkedin.com/in/muhammad-jahanzaib-awan" rel="me noopener" target="_blank">LinkedIn</a> · <a href="https://github.com/muhammad-jahanzaib007" rel="me noopener" target="_blank">GitHub</a></footer>
+<div id="toast"></div>
+<script src="../app.js"></script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2787df95dbb546388bbf0bac8f5cb230"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
