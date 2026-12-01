@@ -1,15 +1,15 @@
 {
   "posts": [
     {
-      "slug": "nlp-certificates-vs-nlp-engineering",
-      "title": "NLP Practitioner Certificates Versus NLP Engineering Roles",
-      "excerpt": "NLP means very different things on a certificate and a job description. Here is why the gap matters and how to read past the acronym.",
+      "slug": "nlp-certificates-versus-engineering-roles",
+      "title": "NLP Practitioner Certificates vs NLP Engineering Roles",
+      "excerpt": "NLP certificates and NLP engineering jobs share an acronym but test different skills entirely. Here is what actually separates them.",
       "date": "2026-12-01",
       "read_min": 5,
       "tag": "NLP",
       "color": "a4",
-      "thumb": "assets/blog/nlp-certificates-vs-nlp-engineering.png",
-      "thumb_alt": "Cover image for the article: NLP Practitioner Certificates Versus NLP Engineering Roles"
+      "thumb": "assets/blog/nlp-certificates-versus-engineering-roles.png",
+      "thumb_alt": "Cover image for the article: NLP Practitioner Certificates vs NLP Engineering Roles"
     },
     {
       "slug": "evaluating-models-vs-testing-software",
