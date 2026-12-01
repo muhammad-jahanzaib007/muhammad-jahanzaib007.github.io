@@ -8,11 +8,11 @@
   <language>en-gb</language>
   <lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0000</lastBuildDate>
   <item>
-    <title>Evaluation Metrics Cheat Sheet: Hidden Assumptions in the Numbers</title>
+    <title>Evaluation Metrics Cheat Sheet: Hidden Assumptions in Your Data</title>
     <link>https://jahanzaibawan.com/blog/evaluation-metrics-cheat-sheet.html</link>
     <guid isPermaLink="true">https://jahanzaibawan.com/blog/evaluation-metrics-cheat-sheet.html</guid>
     <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
-    <description>Accuracy, F1, AUC, RMSE: each one assumes something about your class balance, error costs, or label noise. Know the assumption before you trust the number.</description>
+    <description>Accuracy, F1, AUC, RMSE: each one assumes something about your data that, if wrong, quietly breaks your evaluation.</description>
     <category>Evaluation</category>
   </item>
   <item>
