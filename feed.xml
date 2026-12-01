@@ -6,7 +6,15 @@
   <atom:link href="https://jahanzaibawan.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Short technical posts on machine learning, evaluation and data science.</description>
   <language>en-gb</language>
-  <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <item>
+    <title>NLP Practitioner Certificates Versus NLP Engineering Roles</title>
+    <link>https://jahanzaibawan.com/blog/nlp-certificates-vs-nlp-engineering.html</link>
+    <guid isPermaLink="true">https://jahanzaibawan.com/blog/nlp-certificates-vs-nlp-engineering.html</guid>
+    <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+    <description>NLP means very different things on a certificate and a job description. Here is why the gap matters and how to read past the acronym.</description>
+    <category>NLP</category>
+  </item>
   <item>
     <title>Evaluating a Model Is Not Testing Software</title>
     <link>https://jahanzaibawan.com/blog/evaluating-models-vs-testing-software.html</link>
@@ -158,14 +166,6 @@
     <pubDate>Sat, 21 Nov 2026 09:00:00 +0000</pubDate>
     <description>Softmax temperature reshapes probability outputs without touching predictions, which means &#x27;confidence&#x27; is partly a calibration choice, not a pure signal.</description>
     <category>Evaluation</category>
-  </item>
-  <item>
-    <title>What a Loss Function Change Really Does to Gradients</title>
-    <link>https://jahanzaibawan.com/blog/loss-function-gradients-toy-example.html</link>
-    <guid isPermaLink="true">https://jahanzaibawan.com/blog/loss-function-gradients-toy-example.html</guid>
-    <pubDate>Sat, 21 Nov 2026 09:00:00 +0000</pubDate>
-    <description>A single-point worked example showing how squared error, absolute error, and a hinge-style loss hand the optimiser completely different gradients.</description>
-    <category>Deep Learning</category>
   </item>
 </channel>
 </rss>

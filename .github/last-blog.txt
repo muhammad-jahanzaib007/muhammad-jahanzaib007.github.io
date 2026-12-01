@@ -1,1 +1,1 @@
-2026-11-30T20:02:19Z slug=evaluating-models-vs-testing-software words=1055 title="Evaluating a Model Is Not Testing Software"
+2026-12-01T08:01:09Z slug=nlp-certificates-vs-nlp-engineering words=1001 title="NLP Practitioner Certificates Versus NLP Engineering Roles"

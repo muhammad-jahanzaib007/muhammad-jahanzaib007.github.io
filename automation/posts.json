@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "slug": "nlp-certificates-vs-nlp-engineering",
+      "title": "NLP Practitioner Certificates Versus NLP Engineering Roles",
+      "excerpt": "NLP means very different things on a certificate and a job description. Here is why the gap matters and how to read past the acronym.",
+      "date": "2026-12-01",
+      "read_min": 5,
+      "tag": "NLP",
+      "color": "a4",
+      "thumb": "assets/blog/nlp-certificates-vs-nlp-engineering.png",
+      "thumb_alt": "Cover image for the article: NLP Practitioner Certificates Versus NLP Engineering Roles"
+    },
+    {
       "slug": "evaluating-models-vs-testing-software",
       "title": "Evaluating a Model Is Not Testing Software",
       "excerpt": "Unit tests check that code behaves as specified. Model evaluation checks that a guess generalises. They need different mindsets, and mixing them up is how broken models pass review.",
