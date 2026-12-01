@@ -8,6 +8,14 @@
   <language>en-gb</language>
   <lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0000</lastBuildDate>
   <item>
+    <title>Evaluation Metrics Cheat Sheet: Hidden Assumptions in the Numbers</title>
+    <link>https://jahanzaibawan.com/blog/evaluation-metrics-cheat-sheet.html</link>
+    <guid isPermaLink="true">https://jahanzaibawan.com/blog/evaluation-metrics-cheat-sheet.html</guid>
+    <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Accuracy, F1, AUC, RMSE: each one assumes something about your class balance, error costs, or label noise. Know the assumption before you trust the number.</description>
+    <category>Evaluation</category>
+  </item>
+  <item>
     <title>NLP Practitioner Certificates vs NLP Engineering Roles</title>
     <link>https://jahanzaibawan.com/blog/nlp-certificates-versus-engineering-roles.html</link>
     <guid isPermaLink="true">https://jahanzaibawan.com/blog/nlp-certificates-versus-engineering-roles.html</guid>
@@ -157,14 +165,6 @@
     <guid isPermaLink="true">https://jahanzaibawan.com/blog/parameters-vs-hyperparameters.html</guid>
     <pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate>
     <description>Using a one-line linear regression, I show exactly which numbers are learned and which are chosen, and why mixing them up ruins your evaluation.</description>
-    <category>Evaluation</category>
-  </item>
-  <item>
-    <title>Why Softmax Temperature Changes Apparent Confidence</title>
-    <link>https://jahanzaibawan.com/blog/softmax-temperature-and-confidence.html</link>
-    <guid isPermaLink="true">https://jahanzaibawan.com/blog/softmax-temperature-and-confidence.html</guid>
-    <pubDate>Sat, 21 Nov 2026 09:00:00 +0000</pubDate>
-    <description>Softmax temperature reshapes probability outputs without touching predictions, which means &#x27;confidence&#x27; is partly a calibration choice, not a pure signal.</description>
     <category>Evaluation</category>
   </item>
 </channel>

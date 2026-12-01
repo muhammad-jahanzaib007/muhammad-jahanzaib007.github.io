@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Evaluation Metrics Cheat Sheet: Hidden Assumptions in the Numbers | Muhammad Jahanzaib Awan</title>
+<meta name="description" content="A practical guide to what common evaluation metrics quietly assume about class balance, error costs, and data distribution, with worked examples.">
+<meta name="author" content="Muhammad Jahanzaib Awan">
+<meta name="keywords" content="model evaluation, evaluation metrics, accuracy, precision recall, F1 score, AUC ROC, RMSE, class imbalance, machine learning, Jahanzaib, Jahanzaib Awan, Muhammad Jahanzaib, Muhammad Jahanzaib Awan">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-01">
+<meta property="og:site_name" content="Muhammad Jahanzaib Awan">
+<meta property="og:title" content="Evaluation Metrics Cheat Sheet: Hidden Assumptions in the Numbers">
+<meta property="og:description" content="A practical guide to what common evaluation metrics quietly assume about class balance, error costs, and data distribution, with worked examples.">
+<meta property="og:image" content="https://jahanzaibawan.com/assets/blog/evaluation-metrics-cheat-sheet.png">
+<meta property="og:url" content="https://jahanzaibawan.com/blog/evaluation-metrics-cheat-sheet.html">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Evaluation Metrics Cheat Sheet: Hidden Assumptions in the Numbers">
+<meta name="twitter:image" content="https://jahanzaibawan.com/assets/blog/evaluation-metrics-cheat-sheet.png">
+<link rel="canonical" href="https://jahanzaibawan.com/blog/evaluation-metrics-cheat-sheet.html">
+<link rel="alternate" type="application/rss+xml" title="Muhammad Jahanzaib Awan — Writing" href="https://jahanzaibawan.com/feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2306060a'/%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%2334d399' stroke-width='3'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='800' fill='%23f6f6f8' text-anchor='middle'%3EMJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Evaluation Metrics Cheat Sheet: Hidden Assumptions in the Numbers",
+  "description": "A practical guide to what common evaluation metrics quietly assume about class balance, error costs, and data distribution, with worked examples.",
+  "url": "https://jahanzaibawan.com/blog/evaluation-metrics-cheat-sheet.html",
+  "image": "https://jahanzaibawan.com/assets/blog/evaluation-metrics-cheat-sheet.png",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "inLanguage": "en-GB",
+  "author": { "@type": "Person", "@id": "https://jahanzaibawan.com/#person", "name": "Muhammad Jahanzaib Awan", "alternateName": ["Jahanzaib", "Jahanzaib Awan", "Muhammad Jahanzaib"], "url": "https://jahanzaibawan.com/", "sameAs": ["https://www.linkedin.com/in/muhammad-jahanzaib-awan", "https://github.com/muhammad-jahanzaib007"] },
+  "publisher": { "@type": "Person", "@id": "https://jahanzaibawan.com/#person", "name": "Muhammad Jahanzaib Awan" },
+  "mainEntityOfPage": "https://jahanzaibawan.com/blog/evaluation-metrics-cheat-sheet.html",
+  "isPartOf": { "@type": "Blog", "@id": "https://jahanzaibawan.com/blog.html#blog" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jahanzaibawan.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Writing", "item": "https://jahanzaibawan.com/blog.html" },
+    { "@type": "ListItem", "position": 3, "name": "Evaluation Metrics Cheat Sheet: Hidden Assumptions in the Numbers", "item": "https://jahanzaibawan.com/blog/evaluation-metrics-cheat-sheet.html" }
+  ]
+}
+</script>
+</head>
+<body style="--hc:var(--a5)">
+<a class="skip" href="#main">Skip to content</a>
+<div id="prog"></div><div class="aurora"><b></b><b></b><b></b></div><div class="grain"></div><div id="glow"></div>
+<nav aria-label="Primary"><div class="bar"><a class="brand" href="../index.html"><span class="d"></span>Jahanzaib Awan</a><button class="menubtn" id="menubtn" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><div class="navlinks"><a href="../index.html#work">Work</a><a href="../about.html">About</a><a href="../blog.html">Writing</a><a href="../index.html#contact">Contact</a></div></div></nav>
+
+<div class="wrap narrow" id="main">
+  <div class="phero">
+    <a class="back" href="../blog.html">← All writing</a>
+    <div class="tag">Evaluation · 6 min read · 1 Dec 2026</div>
+    <h1>Evaluation Metrics Cheat Sheet: Hidden Assumptions in the Numbers</h1>
+    <p class="lede">Every metric encodes a belief about your data and your costs. Pick the wrong one and you can optimise your way to a model that fails exactly where it matters.</p>
+  </div>
+
+  <img src="../assets/blog/evaluation-metrics-cheat-sheet.png" alt="Cover image for the article: Evaluation Metrics Cheat Sheet: Hidden Assumptions in the Numbers" style="width:100%;height:auto;border-radius:14px;border:1px solid var(--line2);margin:6px 0 20px;display:block">
+
+<section class='psec reveal'><h2>Why the metric is a hypothesis, not a formality</h2><p>When I pick a metric for a model, I am not just choosing a number to report. I am making a claim about what matters in the real world: which errors are expensive, how the classes are distributed, and whether the data I evaluated on resembles the data the model will meet in production. Most of the confusion I see around model evaluation does not come from using the wrong formula. It comes from using the right formula for a problem that does not exist.</p><p>Consider a fraud detection model trained on a dataset where 2 per cent of transactions are fraudulent. If I report accuracy and get 98 per cent, I have told you almost nothing, because a model that predicts 'not fraud' for every single transaction would also score 98 per cent. The metric assumed something about the problem, namely that both classes are roughly equally common and equally important to get right, and that assumption was false for this dataset. The number was correct arithmetic and a useless summary.</p><p>So before reaching for a metric, I ask three questions: what is the class or outcome distribution, what do false positives cost relative to false negatives, and is the evaluation set actually representative of deployment conditions. The rest of this post works through the common metrics with those three questions in mind.</p></section><section class='psec reveal'><h2>Classification metrics and what they quietly assume</h2><p><strong>Accuracy</strong> assumes classes are roughly balanced and that all errors cost the same. It is a fine default for genuinely balanced problems like distinguishing two equally common image categories, but it collapses as soon as one class dominates. In my fraud example, accuracy effectively assumes fraud and non-fraud are equally important to detect correctly, which is precisely backwards for a problem where missing fraud is the entire point of building the model.</p><p><strong>Precision and recall</strong> assume you already know which error type you care about more. Precision answers 'of the cases I flagged, how many were real', which matters when false positives are costly, such as flagging a loyal customer's card as fraudulent and freezing their account. Recall answers 'of the real cases, how many did I catch', which matters when false negatives are costly, such as missing an actual fraudulent transaction. Neither metric alone tells the full story, and reporting only one lets a model game the other: a classifier that flags everything gets perfect recall and dismal precision.</p><p><strong>F1 score</strong> assumes precision and recall deserve equal weight, which is itself a judgement call, not a neutral default. If a business decides that missing fraud costs ten times more than a false alarm, F1 is the wrong summary; a weighted variant such as F-beta, with beta set above one to favour recall, reflects that cost structure properly. I have seen teams quote F1 as if it were objective, when really it bakes in an implicit one-to-one cost ratio that nobody actually chose on purpose.</p><p><strong>AUC-ROC</strong> assumes you care about ranking quality across all possible decision thresholds, and it assumes the class balance in your test set is meaningful or at least stable. AUC is threshold-independent, which is useful when you have not yet decided where to set the operating point, but it also means a high AUC can hide poor performance at the one threshold you actually deploy. AUC can also look deceptively strong under heavy class imbalance because it averages over regions of the curve that may never be used in practice; the precision-recall curve is usually more honest in that setting because it stays sensitive to how rare the positive class is.</p></section><figure style='margin:24px 0'><img src='../assets/blog/body/evaluation-metrics-cheat-sheet-1.jpg' alt='whiteboard with equations and graphs' loading='lazy' style='width:100%;height:auto;border-radius:12px;border:1px solid var(--line2);display:block'></figure><section class='psec reveal'><h2>Regression metrics and the shape of your errors</h2><p><strong>Mean squared error</strong> assumes large errors are disproportionately bad and that your error distribution is roughly symmetric without extreme outliers dominating the signal. Because it squares the residuals, a single prediction that is wildly off can swamp the average and make the metric mostly a measure of your worst mistake rather than typical performance. If I am predicting house prices and one data entry error puts a flat at ten times its real value, MSE will happily report a terrible score driven almost entirely by that one row.</p><p><strong>Mean absolute error</strong> assumes all errors matter in direct proportion to their size, with no extra penalty for large misses. It is more robust to outliers than MSE and often more interpretable, since it sits in the same units as the target variable. The trade-off is that MAE treats a model that is consistently a little bit wrong the same as one that is usually spot on but occasionally badly wrong, even though the second pattern might be far more dangerous in a safety-critical system.</p><p><strong>R-squared</strong> assumes a linear-ish relationship is the relevant baseline for comparison and that variance explained is the right currency for 'goodness'. It can be misleadingly high on data with a strong trend even when the model's actual predictions are off by a wide margin, and it behaves oddly when compared across datasets with different variances. I treat R-squared as a rough sanity check rather than a final verdict, especially when the underlying relationship is nonlinear or the target has heavy-tailed noise.</p></section><section class='psec reveal'><h2>The assumption that outranks all the others: representativeness</h2><p>Every metric above assumes the test set reflects the distribution the model will actually face, and this is the assumption I see violated most often and taken most for granted. If your evaluation split leaks information from training, through duplicated records, shared users across folds, or features that encode the future, then no metric formula will save you; you will simply be measuring memorisation dressed up as generalisation. A model that scores beautifully on a leaky split can fail completely once deployed, because the number you trusted was never measuring the right thing.</p><p>Temporal data makes this especially easy to get wrong. If you evaluate a time-dependent model using a random shuffle split instead of a chronological one, you let the model peek at patterns from the future to predict the past, inflating every metric regardless of which one you chose. Checking for this kind of leakage is not optional diligence; it is a precondition for any of the formulas above to mean what they claim to mean.</p><p>My practical rule is to write down, before training anything, what the deployment distribution looks like, what an acceptable false positive or false negative rate actually is in business terms, and how the evaluation split was constructed. Only then do I pick a metric, because the metric is just a compact way of answering a question, and it is worthless if I have not been honest about which question I am actually asking.</p></section><figure style='margin:24px 0'><img src='../assets/blog/body/evaluation-metrics-cheat-sheet-2.jpg' alt='analyst reviewing data charts on laptop' loading='lazy' style='width:100%;height:auto;border-radius:12px;border:1px solid var(--line2);display:block'></figure>
+
+  <div class="pnav">
+    <a href="../blog.html">← All writing</a>
+    <a href="../index.html#work">See the project case studies →</a>
+  </div>
+</div>
+
+<footer>© 2026 Muhammad Jahanzaib Awan, AI / Machine Learning Engineer &amp; Data Scientist, Leicester, UK · <a href="https://www.linkedin.com/in/muhammad-jahanzaib-awan" rel="me noopener" target="_blank">LinkedIn</a> · <a href="https://github.com/muhammad-jahanzaib007" rel="me noopener" target="_blank">GitHub</a></footer>
+<div id="toast"></div>
+<script src="../app.js"></script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2787df95dbb546388bbf0bac8f5cb230"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>

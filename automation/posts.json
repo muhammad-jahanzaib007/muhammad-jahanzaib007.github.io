@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "slug": "evaluation-metrics-cheat-sheet",
+      "title": "Evaluation Metrics Cheat Sheet: Hidden Assumptions in the Numbers",
+      "excerpt": "Accuracy, F1, AUC, RMSE: each one assumes something about your class balance, error costs, or label noise. Know the assumption before you trust the number.",
+      "date": "2026-12-01",
+      "read_min": 6,
+      "tag": "Evaluation",
+      "color": "a5",
+      "thumb": "assets/blog/evaluation-metrics-cheat-sheet.png",
+      "thumb_alt": "Cover image for the article: Evaluation Metrics Cheat Sheet: Hidden Assumptions in the Numbers"
+    },
+    {
       "slug": "nlp-certificates-versus-engineering-roles",
       "title": "NLP Practitioner Certificates vs NLP Engineering Roles",
       "excerpt": "NLP certificates and NLP engineering jobs share an acronym but test different skills entirely. Here is what actually separates them.",

@@ -1,1 +1,1 @@
-2026-12-01T08:02:21Z slug=nlp-certificates-versus-engineering-roles words=1047 title="NLP Practitioner Certificates vs NLP Engineering Roles"
+2026-12-01T20:01:52Z slug=evaluation-metrics-cheat-sheet words=1116 title="Evaluation Metrics Cheat Sheet: Hidden Assumptions in the Numbers"
