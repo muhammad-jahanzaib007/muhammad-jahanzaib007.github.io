@@ -8,6 +8,14 @@
   <language>en-gb</language>
   <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0000</lastBuildDate>
   <item>
+    <title>Why Most Prompt Engineering Guides Skip Evaluation Entirely</title>
+    <link>https://jahanzaibawan.com/blog/prompt-engineering-guides-skip-evaluation.html</link>
+    <guid isPermaLink="true">https://jahanzaibawan.com/blog/prompt-engineering-guides-skip-evaluation.html</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Prompt tricks are easy to teach and easy to screenshot. Proving they generalise is harder, which is exactly why most guides never try.</description>
+    <category>Evaluation</category>
+  </item>
+  <item>
     <title>Scoping a Model Evaluation Framework for a Small Team</title>
     <link>https://jahanzaibawan.com/blog/scoping-eval-framework-small-team.html</link>
     <guid isPermaLink="true">https://jahanzaibawan.com/blog/scoping-eval-framework-small-team.html</guid>
@@ -157,14 +165,6 @@
     <guid isPermaLink="true">https://jahanzaibawan.com/blog/decoder-only-vs-encoder-decoder.html</guid>
     <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
     <description>A practical guide to choosing between decoder-only and encoder-decoder transformers when your dataset is small and your compute is limited.</description>
-    <category>NLP</category>
-  </item>
-  <item>
-    <title>Why &#x27;Understanding&#x27; Is the Wrong Word for Language Models</title>
-    <link>https://jahanzaibawan.com/blog/understanding-wrong-word-llms.html</link>
-    <guid isPermaLink="true">https://jahanzaibawan.com/blog/understanding-wrong-word-llms.html</guid>
-    <pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate>
-    <description>Calling a language model&#x27;s output &#x27;understanding&#x27; hides what&#x27;s actually happening and makes failures harder to diagnose. Here&#x27;s a more useful way to talk about it.</description>
     <category>NLP</category>
   </item>
 </channel>

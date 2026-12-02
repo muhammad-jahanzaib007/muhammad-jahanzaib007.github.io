@@ -1,1 +1,1 @@
-2026-12-02T08:02:44Z slug=scoping-eval-framework-small-team words=1008 title="Scoping a Model Evaluation Framework for a Small Team"
+2026-12-02T20:01:40Z slug=prompt-engineering-guides-skip-evaluation words=1052 title="Why Most Prompt Engineering Guides Skip Evaluation Entirely"

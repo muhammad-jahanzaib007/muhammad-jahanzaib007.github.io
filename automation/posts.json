@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "slug": "prompt-engineering-guides-skip-evaluation",
+      "title": "Why Most Prompt Engineering Guides Skip Evaluation Entirely",
+      "excerpt": "Prompt tricks are easy to teach and easy to screenshot. Proving they generalise is harder, which is exactly why most guides never try.",
+      "date": "2026-12-02",
+      "read_min": 5,
+      "tag": "Evaluation",
+      "color": "a2",
+      "thumb": "assets/blog/prompt-engineering-guides-skip-evaluation.png",
+      "thumb_alt": "Cover image for the article: Why Most Prompt Engineering Guides Skip Evaluation Entirely"
+    },
+    {
       "slug": "scoping-eval-framework-small-team",
       "title": "Scoping a Model Evaluation Framework for a Small Team",
       "excerpt": "A practical walkthrough of scoping a model evaluation framework for a small team, from metric choice to leakage-aware splits.",

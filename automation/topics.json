@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Why most prompt engineering guides skip evaluation entirely",
     "What an MLOps engineer salary actually reflects, broken down by responsibility",
     "Choosing an MLOps certification that teaches pipelines, not just vocabulary",
     "Building a lightweight model evaluation harness from scratch in an afternoon",
@@ -328,6 +327,7 @@
     "The difference between evaluating a model and testing software, explained with one example",
     "NLP practitioner certificates versus NLP engineering roles: two fields sharing one acronym",
     "Model evaluation metrics cheat sheet: what each one assumes about your data",
-    "A worked walkthrough of scoping a model evaluation framework for a small team"
+    "A worked walkthrough of scoping a model evaluation framework for a small team",
+    "Why most prompt engineering guides skip evaluation entirely"
   ]
 }
