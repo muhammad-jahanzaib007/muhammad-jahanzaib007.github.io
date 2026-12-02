@@ -12,7 +12,7 @@
     <link>https://jahanzaibawan.com/blog/scoping-eval-framework-small-team.html</link>
     <guid isPermaLink="true">https://jahanzaibawan.com/blog/scoping-eval-framework-small-team.html</guid>
     <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
-    <description>A concrete walkthrough of scoping an evaluation framework when you have three engineers, one model, and no time to waste.</description>
+    <description>A practical walkthrough of scoping a model evaluation framework for a small team, from metric choice to leakage-aware splits.</description>
     <category>Evaluation</category>
   </item>
   <item>

@@ -1,1 +1,1 @@
-2026-12-02T08:01:43Z slug=scoping-eval-framework-small-team words=1065 title="Scoping a Model Evaluation Framework for a Small Team"
+2026-12-02T08:02:44Z slug=scoping-eval-framework-small-team words=1008 title="Scoping a Model Evaluation Framework for a Small Team"

@@ -3,7 +3,7 @@
     {
       "slug": "scoping-eval-framework-small-team",
       "title": "Scoping a Model Evaluation Framework for a Small Team",
-      "excerpt": "A concrete walkthrough of scoping an evaluation framework when you have three engineers, one model, and no time to waste.",
+      "excerpt": "A practical walkthrough of scoping a model evaluation framework for a small team, from metric choice to leakage-aware splits.",
       "date": "2026-12-02",
       "read_min": 5,
       "tag": "Evaluation",
