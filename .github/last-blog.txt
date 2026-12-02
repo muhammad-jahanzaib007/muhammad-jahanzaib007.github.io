@@ -1,1 +1,1 @@
-2026-12-02T20:01:40Z slug=prompt-engineering-guides-skip-evaluation words=1052 title="Why Most Prompt Engineering Guides Skip Evaluation Entirely"
+2026-12-02T20:03:02Z slug=prompt-engineering-guides-skip-evaluation words=991 title="Why Most Prompt Engineering Guides Skip Evaluation Entirely"

@@ -12,7 +12,7 @@
     <link>https://jahanzaibawan.com/blog/prompt-engineering-guides-skip-evaluation.html</link>
     <guid isPermaLink="true">https://jahanzaibawan.com/blog/prompt-engineering-guides-skip-evaluation.html</guid>
     <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
-    <description>Prompt tricks are easy to teach and easy to screenshot. Proving they generalise is harder, which is exactly why most guides never try.</description>
+    <description>Prompt engineering guides love clever wording tricks but rarely explain how to test whether those tricks actually work. That gap matters more than the tricks themselves.</description>
     <category>Evaluation</category>
   </item>
   <item>
