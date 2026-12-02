@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "slug": "scoping-eval-framework-small-team",
+      "title": "Scoping a Model Evaluation Framework for a Small Team",
+      "excerpt": "A concrete walkthrough of scoping an evaluation framework when you have three engineers, one model, and no time to waste.",
+      "date": "2026-12-02",
+      "read_min": 5,
+      "tag": "Evaluation",
+      "color": "a6",
+      "thumb": "assets/blog/scoping-eval-framework-small-team.png",
+      "thumb_alt": "Cover image for the article: Scoping a Model Evaluation Framework for a Small Team"
+    },
+    {
       "slug": "evaluation-metrics-cheat-sheet",
       "title": "Evaluation Metrics Cheat Sheet: Hidden Assumptions in Your Data",
       "excerpt": "Accuracy, F1, AUC, RMSE: each one assumes something about your data that, if wrong, quietly breaks your evaluation.",

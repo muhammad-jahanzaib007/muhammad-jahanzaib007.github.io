@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scoping a Model Evaluation Framework for a Small Team | Muhammad Jahanzaib Awan</title>
+<meta name="description" content="A worked walkthrough of scoping a model evaluation framework for a small team, covering metrics, splits, and practical tradeoffs.">
+<meta name="author" content="Muhammad Jahanzaib Awan">
+<meta name="keywords" content="model evaluation,evaluation framework,machine learning engineering,leakage,small teams,metrics,reproducibility,ML ops, Jahanzaib, Jahanzaib Awan, Muhammad Jahanzaib, Muhammad Jahanzaib Awan">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-02">
+<meta property="og:site_name" content="Muhammad Jahanzaib Awan">
+<meta property="og:title" content="Scoping a Model Evaluation Framework for a Small Team">
+<meta property="og:description" content="A worked walkthrough of scoping a model evaluation framework for a small team, covering metrics, splits, and practical tradeoffs.">
+<meta property="og:image" content="https://jahanzaibawan.com/assets/blog/scoping-eval-framework-small-team.png">
+<meta property="og:url" content="https://jahanzaibawan.com/blog/scoping-eval-framework-small-team.html">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Scoping a Model Evaluation Framework for a Small Team">
+<meta name="twitter:image" content="https://jahanzaibawan.com/assets/blog/scoping-eval-framework-small-team.png">
+<link rel="canonical" href="https://jahanzaibawan.com/blog/scoping-eval-framework-small-team.html">
+<link rel="alternate" type="application/rss+xml" title="Muhammad Jahanzaib Awan — Writing" href="https://jahanzaibawan.com/feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2306060a'/%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%2334d399' stroke-width='3'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='800' fill='%23f6f6f8' text-anchor='middle'%3EMJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Scoping a Model Evaluation Framework for a Small Team",
+  "description": "A worked walkthrough of scoping a model evaluation framework for a small team, covering metrics, splits, and practical tradeoffs.",
+  "url": "https://jahanzaibawan.com/blog/scoping-eval-framework-small-team.html",
+  "image": "https://jahanzaibawan.com/assets/blog/scoping-eval-framework-small-team.png",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "inLanguage": "en-GB",
+  "author": { "@type": "Person", "@id": "https://jahanzaibawan.com/#person", "name": "Muhammad Jahanzaib Awan", "alternateName": ["Jahanzaib", "Jahanzaib Awan", "Muhammad Jahanzaib"], "url": "https://jahanzaibawan.com/", "sameAs": ["https://www.linkedin.com/in/muhammad-jahanzaib-awan", "https://github.com/muhammad-jahanzaib007"] },
+  "publisher": { "@type": "Person", "@id": "https://jahanzaibawan.com/#person", "name": "Muhammad Jahanzaib Awan" },
+  "mainEntityOfPage": "https://jahanzaibawan.com/blog/scoping-eval-framework-small-team.html",
+  "isPartOf": { "@type": "Blog", "@id": "https://jahanzaibawan.com/blog.html#blog" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jahanzaibawan.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Writing", "item": "https://jahanzaibawan.com/blog.html" },
+    { "@type": "ListItem", "position": 3, "name": "Scoping a Model Evaluation Framework for a Small Team", "item": "https://jahanzaibawan.com/blog/scoping-eval-framework-small-team.html" }
+  ]
+}
+</script>
+</head>
+<body style="--hc:var(--a6)">
+<a class="skip" href="#main">Skip to content</a>
+<div id="prog"></div><div class="aurora"><b></b><b></b><b></b></div><div class="grain"></div><div id="glow"></div>
+<nav aria-label="Primary"><div class="bar"><a class="brand" href="../index.html"><span class="d"></span>Jahanzaib Awan</a><button class="menubtn" id="menubtn" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><div class="navlinks"><a href="../index.html#work">Work</a><a href="../about.html">About</a><a href="../blog.html">Writing</a><a href="../index.html#contact">Contact</a></div></div></nav>
+
+<div class="wrap narrow" id="main">
+  <div class="phero">
+    <a class="back" href="../blog.html">← All writing</a>
+    <div class="tag">Evaluation · 5 min read · 2 Dec 2026</div>
+    <h1>Scoping a Model Evaluation Framework for a Small Team</h1>
+    <p class="lede">A practical walkthrough of how to decide what to measure, what to skip, and how to avoid building an evaluation system nobody trusts.</p>
+  </div>
+
+  <img src="../assets/blog/scoping-eval-framework-small-team.png" alt="Cover image for the article: Scoping a Model Evaluation Framework for a Small Team" style="width:100%;height:auto;border-radius:14px;border:1px solid var(--line2);margin:6px 0 20px;display:block">
+
+<section class='psec reveal'><h2>Why scoping matters before you write a single metric</h2><p>Most evaluation frameworks fail not because the metrics are wrong, but because nobody agreed on what the evaluation was for in the first place. A small team building a classifier or a recommender will often jump straight to accuracy, F1, or AUC without asking the harder question: what decision does this number support, and who is going to act on it. If the answer is vague, the framework will drift into a dashboard that looks impressive and tells you nothing useful at review time.</p><p>Imagine a three-person team building a model to flag risky transactions for manual review. The obvious instinct is to track accuracy on a held-out test set and call it done. But accuracy hides the thing that actually matters: how many risky transactions slip through, and how many analysts get swamped with false alarms. Scoping the framework properly means starting from the operational question, not the modelling question. The operational question here is roughly: given a fixed review capacity of, say, 200 cases a day, what precision can we achieve at the recall level the business needs.</p><p>Once you frame it that way, the metric choice almost falls out naturally. You need precision at a fixed recall, or recall at a fixed review budget, not a single blended score. This is the first scoping decision a small team has to make explicitly and write down, because three months later when someone asks why the model regressed, you want a documented reason the metric was chosen, not a guess.</p></section><section class='psec reveal'><h2>Choosing splits that will not quietly lie to you</h2><p>With a small team, the temptation is to grab whatever data is available, shuffle it, and do a random train test split. This is usually fine for a tutorial and usually wrong for production. If your transactions are grouped by customer, and a customer can appear in both the training set and the test set, your model can learn customer-specific patterns that will never generalise to a new customer. The test score looks great and the live performance disappoints within weeks.</p><p>A concrete worked example helps here. Suppose you have 50,000 transactions from 4,000 customers, with heavy repeat activity, say an average of twelve transactions per customer. A random 80/20 split will place most customers in both sets. The model picks up on customer-level identifiers, timing patterns, or even device fingerprints that happen to correlate with the label, and reports 94 percent accuracy. Switch to a grouped split, where every transaction from a given customer lands entirely in either train or test, and that same model might report 81 percent. That thirteen-point gap is not model decay, it is leakage you never noticed, and it is exactly the kind of thing a scoping document should force you to check before anyone celebrates a result.</p><p>For a small team, the fix is cheap: decide the grouping key up front, write a single function that performs the split, and make every experiment call that function rather than letting each person roll their own. This is unglamorous work, but it is the difference between a framework people trust and one that quietly misleads you for months.</p></section><figure style='margin:24px 0'><img src='../assets/blog/body/scoping-eval-framework-small-team-1.jpg' alt='whiteboard with equations' loading='lazy' style='width:100%;height:auto;border-radius:12px;border:1px solid var(--line2);display:block'></figure><section class='psec reveal'><h2>Baselines, thresholds, and deciding what counts as good enough</h2><p>A framework without a baseline is just a leaderboard with one entry. Before investing in a more sophisticated model, a small team should commit to at least two reference points: a trivial baseline, such as always predicting the majority class or a simple rule like flagging transactions above a fixed amount, and a strong but simple baseline, such as logistic regression on a handful of obvious features. If your fancy gradient-boosted model cannot beat the simple baseline by a meaningful margin, that is valuable information, not a failure.</p><p>Say the majority-class baseline gives you 60 percent precision at the recall level the business wants, and simple logistic regression gets you to 74 percent. If your new model reaches 76 percent, you have to ask whether two points of precision justifies the added complexity, the slower inference, and the harder debugging. In a small team, that complexity cost is not abstract: it is one engineer spending a week maintaining a model nobody else fully understands. Scoping the framework means deciding in advance what improvement threshold is worth that cost, rather than negotiating it after the fact when everyone is emotionally attached to the new model.</p><p>Thresholds also need to be fixed before you look at results, not tuned afterwards to make a number look good. If you decide the decision threshold for flagging a transaction by optimising it on the test set, you have effectively leaked test information into your reporting. The honest approach is to pick the threshold on a validation set, or to report a small range of thresholds so stakeholders can see the tradeoff curve rather than a single cherry-picked point.</p></section><section class='psec reveal'><h2>Keeping the framework reproducible with three people and no dedicated infra team</h2><p>A small team rarely has the luxury of a dedicated MLOps engineer, so reproducibility has to be designed in cheaply. The practical version of this is boring but effective: pin the random seed, log the exact data snapshot used for each evaluation, and store the split indices rather than regenerating them each run. Without this, two people can report different numbers for the supposedly same experiment, and you will waste a meeting figuring out whose number is right instead of discussing the actual result.</p><p>A sensible minimum viable version looks like this: a single evaluation script that takes a model artifact and a frozen test set, outputs precision, recall, and the confusion matrix at the agreed threshold, and writes a short text summary alongside the raw numbers. It does not need to be elaborate. The point is that anyone on the team can run it and get the same answer, and six months later a new hire can read the summary and understand what was measured and why.</p><p>The practical takeaway is that scoping an evaluation framework is mostly a sequence of decisions made early and in writing: what metric reflects the real decision, how the data is split to avoid leakage, what baseline has to be beaten, and how results are frozen so they can be trusted later. None of this requires heavy tooling. It requires discipline, and for a small team, discipline is usually the scarcer resource.</p></section><figure style='margin:24px 0'><img src='../assets/blog/body/scoping-eval-framework-small-team-2.jpg' alt='office team reviewing charts' loading='lazy' style='width:100%;height:auto;border-radius:12px;border:1px solid var(--line2);display:block'></figure>
+
+  <div class="pnav">
+    <a href="../blog.html">← All writing</a>
+    <a href="../index.html#work">See the project case studies →</a>
+  </div>
+</div>
+
+<footer>© 2026 Muhammad Jahanzaib Awan, AI / Machine Learning Engineer &amp; Data Scientist, Leicester, UK · <a href="https://www.linkedin.com/in/muhammad-jahanzaib-awan" rel="me noopener" target="_blank">LinkedIn</a> · <a href="https://github.com/muhammad-jahanzaib007" rel="me noopener" target="_blank">GitHub</a></footer>
+<div id="toast"></div>
+<script src="../app.js"></script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2787df95dbb546388bbf0bac8f5cb230"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>

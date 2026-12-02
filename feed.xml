@@ -6,7 +6,15 @@
   <atom:link href="https://jahanzaibawan.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Short technical posts on machine learning, evaluation and data science.</description>
   <language>en-gb</language>
-  <lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Scoping a Model Evaluation Framework for a Small Team</title>
+    <link>https://jahanzaibawan.com/blog/scoping-eval-framework-small-team.html</link>
+    <guid isPermaLink="true">https://jahanzaibawan.com/blog/scoping-eval-framework-small-team.html</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
+    <description>A concrete walkthrough of scoping an evaluation framework when you have three engineers, one model, and no time to waste.</description>
+    <category>Evaluation</category>
+  </item>
   <item>
     <title>Evaluation Metrics Cheat Sheet: Hidden Assumptions in Your Data</title>
     <link>https://jahanzaibawan.com/blog/evaluation-metrics-cheat-sheet.html</link>
@@ -158,14 +166,6 @@
     <pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate>
     <description>Calling a language model&#x27;s output &#x27;understanding&#x27; hides what&#x27;s actually happening and makes failures harder to diagnose. Here&#x27;s a more useful way to talk about it.</description>
     <category>NLP</category>
-  </item>
-  <item>
-    <title>Parameters vs Hyperparameters, Shown on One Small Model</title>
-    <link>https://jahanzaibawan.com/blog/parameters-vs-hyperparameters.html</link>
-    <guid isPermaLink="true">https://jahanzaibawan.com/blog/parameters-vs-hyperparameters.html</guid>
-    <pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate>
-    <description>Using a one-line linear regression, I show exactly which numbers are learned and which are chosen, and why mixing them up ruins your evaluation.</description>
-    <category>Evaluation</category>
   </item>
 </channel>
 </rss>
