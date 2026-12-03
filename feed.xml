@@ -6,7 +6,15 @@
   <atom:link href="https://jahanzaibawan.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Short technical posts on machine learning, evaluation and data science.</description>
   <language>en-gb</language>
-  <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <item>
+    <title>What an MLOps Engineer Salary Actually Reflects</title>
+    <link>https://jahanzaibawan.com/blog/mlops-engineer-salary-responsibility.html</link>
+    <guid isPermaLink="true">https://jahanzaibawan.com/blog/mlops-engineer-salary-responsibility.html</guid>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+    <description>MLOps salaries map to operational risk, not tool lists. Here is the responsibility ladder that actually drives pay.</description>
+    <category>Careers</category>
+  </item>
   <item>
     <title>Why Most Prompt Engineering Guides Skip Evaluation Entirely</title>
     <link>https://jahanzaibawan.com/blog/prompt-engineering-guides-skip-evaluation.html</link>
@@ -157,14 +165,6 @@
     <guid isPermaLink="true">https://jahanzaibawan.com/blog/tokeniser-vocabulary-size-behaviour.html</guid>
     <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
     <description>One word, three tokenisations: a concrete look at how vocabulary size changes sequence length, rare word handling, and what a model actually has to learn.</description>
-    <category>NLP</category>
-  </item>
-  <item>
-    <title>Decoder-Only or Encoder-Decoder for a Small Task</title>
-    <link>https://jahanzaibawan.com/blog/decoder-only-vs-encoder-decoder.html</link>
-    <guid isPermaLink="true">https://jahanzaibawan.com/blog/decoder-only-vs-encoder-decoder.html</guid>
-    <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
-    <description>A practical guide to choosing between decoder-only and encoder-decoder transformers when your dataset is small and your compute is limited.</description>
     <category>NLP</category>
   </item>
 </channel>

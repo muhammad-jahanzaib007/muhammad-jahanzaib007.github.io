@@ -1,6 +1,5 @@
 {
   "queue": [
-    "What an MLOps engineer salary actually reflects, broken down by responsibility",
     "Choosing an MLOps certification that teaches pipelines, not just vocabulary",
     "Building a lightweight model evaluation harness from scratch in an afternoon",
     "Why transformer architectures borrowed their name, and why the confusion persists online",
@@ -328,6 +327,7 @@
     "NLP practitioner certificates versus NLP engineering roles: two fields sharing one acronym",
     "Model evaluation metrics cheat sheet: what each one assumes about your data",
     "A worked walkthrough of scoping a model evaluation framework for a small team",
-    "Why most prompt engineering guides skip evaluation entirely"
+    "Why most prompt engineering guides skip evaluation entirely",
+    "What an MLOps engineer salary actually reflects, broken down by responsibility"
   ]
 }
