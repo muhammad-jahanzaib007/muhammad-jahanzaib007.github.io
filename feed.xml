@@ -8,6 +8,14 @@
   <language>en-gb</language>
   <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0000</lastBuildDate>
   <item>
+    <title>Choosing an MLOps Certification That Teaches Pipelines</title>
+    <link>https://jahanzaibawan.com/blog/mlops-certification-pipelines-not-vocabulary.html</link>
+    <guid isPermaLink="true">https://jahanzaibawan.com/blog/mlops-certification-pipelines-not-vocabulary.html</guid>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Vocabulary-heavy MLOps courses teach you to name the parts. Good ones make you wire a pipeline together and watch it fail, then fix it.</description>
+    <category>MLOps</category>
+  </item>
+  <item>
     <title>What an MLOps Engineer Salary Actually Reflects</title>
     <link>https://jahanzaibawan.com/blog/mlops-engineer-salary-breakdown.html</link>
     <guid isPermaLink="true">https://jahanzaibawan.com/blog/mlops-engineer-salary-breakdown.html</guid>
@@ -158,14 +166,6 @@
     <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
     <description>Why neural networks often nail the training set long before they learn the underlying rule, worked through with a small modular arithmetic example.</description>
     <category>Deep Learning</category>
-  </item>
-  <item>
-    <title>How Tokeniser Vocabulary Size Quietly Shapes Model Behaviour</title>
-    <link>https://jahanzaibawan.com/blog/tokeniser-vocabulary-size-behaviour.html</link>
-    <guid isPermaLink="true">https://jahanzaibawan.com/blog/tokeniser-vocabulary-size-behaviour.html</guid>
-    <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
-    <description>One word, three tokenisations: a concrete look at how vocabulary size changes sequence length, rare word handling, and what a model actually has to learn.</description>
-    <category>NLP</category>
   </item>
 </channel>
 </rss>

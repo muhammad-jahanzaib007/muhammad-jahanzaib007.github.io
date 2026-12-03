@@ -1,6 +1,5 @@
 {
   "queue": [
-    "Choosing an MLOps certification that teaches pipelines, not just vocabulary",
     "Building a lightweight model evaluation harness from scratch in an afternoon",
     "Why transformer architectures borrowed their name, and why the confusion persists online",
     "MLOps tools for a solo practitioner: what earns its place on a laptop",
@@ -328,6 +327,7 @@
     "Model evaluation metrics cheat sheet: what each one assumes about your data",
     "A worked walkthrough of scoping a model evaluation framework for a small team",
     "Why most prompt engineering guides skip evaluation entirely",
-    "What an MLOps engineer salary actually reflects, broken down by responsibility"
+    "What an MLOps engineer salary actually reflects, broken down by responsibility",
+    "Choosing an MLOps certification that teaches pipelines, not just vocabulary"
   ]
 }

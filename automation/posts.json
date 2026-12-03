@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "slug": "mlops-certification-pipelines-not-vocabulary",
+      "title": "Choosing an MLOps Certification That Teaches Pipelines",
+      "excerpt": "Vocabulary-heavy MLOps courses teach you to name the parts. Good ones make you wire a pipeline together and watch it fail, then fix it.",
+      "date": "2026-12-03",
+      "read_min": 5,
+      "tag": "MLOps",
+      "color": "a4",
+      "thumb": "assets/blog/mlops-certification-pipelines-not-vocabulary.png",
+      "thumb_alt": "Cover image for the article: Choosing an MLOps Certification That Teaches Pipelines"
+    },
+    {
       "slug": "mlops-engineer-salary-breakdown",
       "title": "What an MLOps Engineer Salary Actually Reflects",
       "excerpt": "MLOps salaries get quoted as one figure, but they really pay for infrastructure skill, reliability ownership, and the rare ability to bridge research and production.",
