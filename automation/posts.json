@@ -3,7 +3,7 @@
     {
       "slug": "mlops-certification-pipelines-not-vocabulary",
       "title": "Choosing an MLOps Certification That Teaches Pipelines",
-      "excerpt": "Vocabulary-heavy MLOps courses teach you to name the parts. Good ones make you wire a pipeline together and watch it fail, then fix it.",
+      "excerpt": "A good MLOps certification should leave you with a pipeline you built and broke, not a glossary of terms you can recite.",
       "date": "2026-12-03",
       "read_min": 5,
       "tag": "MLOps",
