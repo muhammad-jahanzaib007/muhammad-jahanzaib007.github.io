@@ -1,14 +1,14 @@
 {
   "posts": [
     {
-      "slug": "mlops-engineer-salary-responsibility",
+      "slug": "mlops-engineer-salary-breakdown",
       "title": "What an MLOps Engineer Salary Actually Reflects",
-      "excerpt": "MLOps salaries map to operational risk, not tool lists. Here is the responsibility ladder that actually drives pay.",
+      "excerpt": "MLOps salaries get quoted as one figure, but they really pay for infrastructure skill, reliability ownership, and the rare ability to bridge research and production.",
       "date": "2026-12-03",
-      "read_min": 6,
+      "read_min": 5,
       "tag": "Careers",
       "color": "a3",
-      "thumb": "assets/blog/mlops-engineer-salary-responsibility.png",
+      "thumb": "assets/blog/mlops-engineer-salary-breakdown.png",
       "thumb_alt": "Cover image for the article: What an MLOps Engineer Salary Actually Reflects"
     },
     {
