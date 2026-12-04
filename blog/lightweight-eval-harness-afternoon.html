@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Building a Lightweight Model Evaluation Harness in an Afternoon | Muhammad Jahanzaib Awan</title>
+<meta name="description" content="A practical guide to building a minimal, leakage-aware model evaluation harness from scratch, with a worked example and reasons it beats ad hoc scripts.">
+<meta name="author" content="Muhammad Jahanzaib Awan">
+<meta name="keywords" content="model evaluation, evaluation harness, machine learning, data leakage, reproducibility, baselines, cross validation, metrics, Jahanzaib, Jahanzaib Awan, Muhammad Jahanzaib, Muhammad Jahanzaib Awan">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-04">
+<meta property="og:site_name" content="Muhammad Jahanzaib Awan">
+<meta property="og:title" content="Building a Lightweight Model Evaluation Harness in an Afternoon">
+<meta property="og:description" content="A practical guide to building a minimal, leakage-aware model evaluation harness from scratch, with a worked example and reasons it beats ad hoc scripts.">
+<meta property="og:image" content="https://jahanzaibawan.com/assets/blog/lightweight-eval-harness-afternoon.png">
+<meta property="og:url" content="https://jahanzaibawan.com/blog/lightweight-eval-harness-afternoon.html">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Building a Lightweight Model Evaluation Harness in an Afternoon">
+<meta name="twitter:image" content="https://jahanzaibawan.com/assets/blog/lightweight-eval-harness-afternoon.png">
+<link rel="canonical" href="https://jahanzaibawan.com/blog/lightweight-eval-harness-afternoon.html">
+<link rel="alternate" type="application/rss+xml" title="Muhammad Jahanzaib Awan — Writing" href="https://jahanzaibawan.com/feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2306060a'/%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%2334d399' stroke-width='3'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='800' fill='%23f6f6f8' text-anchor='middle'%3EMJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Building a Lightweight Model Evaluation Harness in an Afternoon",
+  "description": "A practical guide to building a minimal, leakage-aware model evaluation harness from scratch, with a worked example and reasons it beats ad hoc scripts.",
+  "url": "https://jahanzaibawan.com/blog/lightweight-eval-harness-afternoon.html",
+  "image": "https://jahanzaibawan.com/assets/blog/lightweight-eval-harness-afternoon.png",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "inLanguage": "en-GB",
+  "author": { "@type": "Person", "@id": "https://jahanzaibawan.com/#person", "name": "Muhammad Jahanzaib Awan", "alternateName": ["Jahanzaib", "Jahanzaib Awan", "Muhammad Jahanzaib"], "url": "https://jahanzaibawan.com/", "sameAs": ["https://www.linkedin.com/in/muhammad-jahanzaib-awan", "https://github.com/muhammad-jahanzaib007"] },
+  "publisher": { "@type": "Person", "@id": "https://jahanzaibawan.com/#person", "name": "Muhammad Jahanzaib Awan" },
+  "mainEntityOfPage": "https://jahanzaibawan.com/blog/lightweight-eval-harness-afternoon.html",
+  "isPartOf": { "@type": "Blog", "@id": "https://jahanzaibawan.com/blog.html#blog" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jahanzaibawan.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Writing", "item": "https://jahanzaibawan.com/blog.html" },
+    { "@type": "ListItem", "position": 3, "name": "Building a Lightweight Model Evaluation Harness in an Afternoon", "item": "https://jahanzaibawan.com/blog/lightweight-eval-harness-afternoon.html" }
+  ]
+}
+</script>
+</head>
+<body style="--hc:var(--a5)">
+<a class="skip" href="#main">Skip to content</a>
+<div id="prog"></div><div class="aurora"><b></b><b></b><b></b></div><div class="grain"></div><div id="glow"></div>
+<nav aria-label="Primary"><div class="bar"><a class="brand" href="../index.html"><span class="d"></span>Jahanzaib Awan</a><button class="menubtn" id="menubtn" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><div class="navlinks"><a href="../index.html#work">Work</a><a href="../about.html">About</a><a href="../blog.html">Writing</a><a href="../index.html#contact">Contact</a></div></div></nav>
+
+<div class="wrap narrow" id="main">
+  <div class="phero">
+    <a class="back" href="../blog.html">← All writing</a>
+    <div class="tag">Evaluation · 5 min read · 4 Dec 2026</div>
+    <h1>Building a Lightweight Model Evaluation Harness in an Afternoon</h1>
+    <p class="lede">You do not need a sprawling framework to evaluate models properly. A few hundred lines of disciplined code will catch most of the mistakes that quietly wreck published numbers.</p>
+  </div>
+
+  <img src="../assets/blog/lightweight-eval-harness-afternoon.png" alt="Cover image for the article: Building a Lightweight Model Evaluation Harness in an Afternoon" style="width:100%;height:auto;border-radius:14px;border:1px solid var(--line2);margin:6px 0 20px;display:block">
+
+<section class='psec reveal'><h2>Why bother writing your own</h2><p>Most people evaluate models the way they learned to in a tutorial: split the data once, fit, call a metric function, report the number, move on. It works until it does not, and the failure mode is rarely loud. It is a quiet leak between train and test, a metric that silently ignores class imbalance, or a comparison between two models evaluated on slightly different folds. None of this throws an error. It just produces a number that looks fine and is wrong.</p><p>I used to reach for whatever evaluation utilities came bundled with a library, trusting that popular tools must be doing the right thing. The problem is not that these tools are bad; it is that I did not always understand what they were doing under the hood, which split strategy they defaulted to, or how they handled ties and missing predictions. Writing a small harness from scratch forces you to make every decision explicit. You cannot accidentally leak data through a default argument you never read.</p><p>The other reason is portability. A harness you built yourself, with no exotic dependencies, is something you can drop into any project in minutes. It becomes a habit rather than a one-off script, and habits are what actually produce reproducible research, not good intentions written in a README.</p></section><section class='psec reveal'><h2>The core pieces, and why each one earns its place</h2><p>A minimal harness needs four things: a deterministic split, a baseline, a metric suite, and a logging format. Leave any of these out and you lose the ability to trust your own results later.</p><p>The split comes first because everything downstream depends on it. Fix a random seed, write the split indices to disk, and never regenerate them casually. Say you have four thousand records split eighty-twenty. If you reshuffle before every run because you forgot to cache the split, your test set drifts by a few hundred records each time, and small improvements become unmeasurable noise. Saving the split once, as a plain list of indices or a hash, removes that uncertainty entirely.</p><p>The baseline matters more than people admit. Before you report that your model reaches seventy-eight percent accuracy, you need to know what a trivial majority-class predictor achieves. If seventy-two percent of your labels are the same class, a model that always predicts that class already scores seventy-two percent, and your six-point gain suddenly looks much less impressive. I always bake a majority-class or mean-value baseline directly into the harness so it runs automatically alongside every real model, never as an afterthought I might skip.</p><p>The metric suite should report more than one number. Accuracy alone hides imbalance; a single F1 score hides which class is failing. A compact harness computes precision, recall, and F1 per class, plus a confusion matrix, every single run. It costs almost nothing computationally and saves you from the awkward moment, weeks later, of realising your model never once predicted the minority class.</p></section><figure style='margin:24px 0'><img src='../assets/blog/body/lightweight-eval-harness-afternoon-1.jpg' alt='laptop with spreadsheet of data' loading='lazy' style='width:100%;height:auto;border-radius:12px;border:1px solid var(--line2);display:block'></figure><section class='psec reveal'><h2>A worked example you can hold in your head</h2><p>Imagine a binary classification task with three thousand examples, where seventy percent belong to the negative class. You fix a seed, split sixty-twenty-twenty into train, validation, and test, and save the indices as a text file. The majority-class baseline, built into the harness, scores seventy percent accuracy and an F1 of zero on the positive class, because it never predicts positive at all. That number is now your floor.</p><p>You train a logistic regression and a small gradient-boosted model. The harness runs both through the identical split and the identical metric function, logging results to a single CSV: model name, seed, accuracy, precision, recall, F1 per class, and a timestamp. Logistic regression comes back at seventy-four percent accuracy but an F1 of 0.31 on the positive class. The gradient-boosted model reaches seventy-six percent accuracy with an F1 of 0.52 on the positive class. Without the per-class breakdown, you would have looked at accuracy alone and seen only a two-point gap, missing that the boosted model is nearly twice as good at the thing that actually matters.</p><p>Now repeat the run with three different seeds for the split itself, not just the model initialisation. If the boosted model's F1 ranges from 0.44 to 0.58 across seeds, you have learned something important: your test set is small enough that a single split cannot be trusted as the final word. That instability is invisible if you only ever ran one split, and it is exactly the kind of thing a five-minute addition to the harness, a loop over three seeds instead of one, will reveal.</p><p>This is also where leakage checks pay off. A simple assertion that no index appears in both the train and test sets, run automatically before training starts, catches an entire category of mistake that otherwise surfaces only when someone else tries to reproduce your pipeline and gets suspiciously perfect numbers.</p></section><section class='psec reveal'><h2>Keeping it small on purpose</h2><p>The temptation, once the harness works, is to keep adding features: plugin architectures, configuration files with dozens of options, support for every model type you might someday use. Resist this. The value of the afternoon build is that you understand every line of it. The moment it grows past a few hundred lines with clear functions for splitting, baselining, scoring, and logging, you have recreated the opacity you were trying to escape.</p><p>A good test of whether it is still lightweight: can you explain, from memory, exactly how the split was generated and exactly which metrics get logged for every run? If the answer is yes, the harness is doing its job. If you have to go and read your own code to remember, it has grown too large.</p><p>The practical takeaway is simple. Spend an afternoon writing a split function that saves its indices, a baseline that runs automatically, a metric function that reports more than accuracy, and a logger that appends every run to a single file. That combination will catch more real mistakes than most elaborate frameworks, precisely because you built it, you understand it, and you will actually use it every time.</p></section><figure style='margin:24px 0'><img src='../assets/blog/body/lightweight-eval-harness-afternoon-2.jpg' alt='handwritten notes and calculator on desk' loading='lazy' style='width:100%;height:auto;border-radius:12px;border:1px solid var(--line2);display:block'></figure>
+
+  <div class="pnav">
+    <a href="../blog.html">← All writing</a>
+    <a href="../index.html#work">See the project case studies →</a>
+  </div>
+</div>
+
+<footer>© 2026 Muhammad Jahanzaib Awan, AI / Machine Learning Engineer &amp; Data Scientist, Leicester, UK · <a href="https://www.linkedin.com/in/muhammad-jahanzaib-awan" rel="me noopener" target="_blank">LinkedIn</a> · <a href="https://github.com/muhammad-jahanzaib007" rel="me noopener" target="_blank">GitHub</a></footer>
+<div id="toast"></div>
+<script src="../app.js"></script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2787df95dbb546388bbf0bac8f5cb230"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>

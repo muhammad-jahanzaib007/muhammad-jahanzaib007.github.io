@@ -6,7 +6,15 @@
   <atom:link href="https://jahanzaibawan.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Short technical posts on machine learning, evaluation and data science.</description>
   <language>en-gb</language>
-  <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Building a Lightweight Model Evaluation Harness in an Afternoon</title>
+    <link>https://jahanzaibawan.com/blog/lightweight-eval-harness-afternoon.html</link>
+    <guid isPermaLink="true">https://jahanzaibawan.com/blog/lightweight-eval-harness-afternoon.html</guid>
+    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+    <description>A small, well-structured evaluation harness beats a borrowed framework you half understand. Here is how to build one in an afternoon and why it matters.</description>
+    <category>Evaluation</category>
+  </item>
   <item>
     <title>Choosing an MLOps Certification That Teaches Pipelines</title>
     <link>https://jahanzaibawan.com/blog/mlops-certification-pipelines-not-vocabulary.html</link>
@@ -158,14 +166,6 @@
     <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
     <description>Identical scripts can still give different accuracy numbers. I unpack the hidden sources of randomness and how to control them properly.</description>
     <category>Evaluation</category>
-  </item>
-  <item>
-    <title>A Worked Example of Why Models Memorise Before They Generalise</title>
-    <link>https://jahanzaibawan.com/blog/memorise-before-generalise.html</link>
-    <guid isPermaLink="true">https://jahanzaibawan.com/blog/memorise-before-generalise.html</guid>
-    <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
-    <description>Why neural networks often nail the training set long before they learn the underlying rule, worked through with a small modular arithmetic example.</description>
-    <category>Deep Learning</category>
   </item>
 </channel>
 </rss>

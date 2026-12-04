@@ -1,1 +1,1 @@
-2026-12-03T20:03:17Z slug=mlops-certification-pipelines-not-vocabulary words=1078 title="Choosing an MLOps Certification That Teaches Pipelines"
+2026-12-04T08:01:59Z slug=lightweight-eval-harness-afternoon words=1015 title="Building a Lightweight Model Evaluation Harness in an Afternoon"

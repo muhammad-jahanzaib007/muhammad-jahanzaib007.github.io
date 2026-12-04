@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "slug": "lightweight-eval-harness-afternoon",
+      "title": "Building a Lightweight Model Evaluation Harness in an Afternoon",
+      "excerpt": "A small, well-structured evaluation harness beats a borrowed framework you half understand. Here is how to build one in an afternoon and why it matters.",
+      "date": "2026-12-04",
+      "read_min": 5,
+      "tag": "Evaluation",
+      "color": "a5",
+      "thumb": "assets/blog/lightweight-eval-harness-afternoon.png",
+      "thumb_alt": "Cover image for the article: Building a Lightweight Model Evaluation Harness in an Afternoon"
+    },
+    {
       "slug": "mlops-certification-pipelines-not-vocabulary",
       "title": "Choosing an MLOps Certification That Teaches Pipelines",
       "excerpt": "A good MLOps certification should leave you with a pipeline you built and broke, not a glossary of terms you can recite.",

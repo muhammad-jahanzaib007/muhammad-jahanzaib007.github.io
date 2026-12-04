@@ -1,11 +1,25 @@
 {
   "queue": [
-    "Building a lightweight model evaluation harness from scratch in an afternoon",
     "Why transformer architectures borrowed their name, and why the confusion persists online",
     "MLOps tools for a solo practitioner: what earns its place on a laptop",
     "The honest anatomy of a prompt engineering job: what you do beyond writing prompts",
     "Evaluating NLP systems before transformers existed: what still holds up",
-    "A practical glossary of model evaluation terms that interviewers actually use"
+    "A practical glossary of model evaluation terms that interviewers actually use",
+    "What a large language model actually is: a definition that survives scrutiny",
+    "LLM benchmarks versus LLM arenas: two different ways of measuring the same model",
+    "Choosing a prompt engineering course: what to look for before you pay",
+    "Prompt engineering certifications: signal, padding, and what employers actually check",
+    "Writing your first structured prompt and measuring whether it actually helped",
+    "Computer vision engineer roles decoded: what the job posting really expects",
+    "Computer vision models explained from pixels to predictions, step by step",
+    "Data science versus data analytics: the distinction that changes your day job",
+    "Data science certifications mapped against what hiring managers actually screen for",
+    "Choosing a data science degree or minor: what each prepares you to do",
+    "Deep learning versus machine learning: settling the question with one worked example",
+    "What makes a deep learning algorithm 'deep': depth, not just layers",
+    "Choosing your first deep learning book: what to read before the hype",
+    "Deep learning courses compared: what a structured syllabus should actually cover",
+    "A practical glossary for LLM terms that interviewers expect you to know"
   ],
   "published": [
     "UAV object classification data-leakage case study",
@@ -328,6 +342,7 @@
     "A worked walkthrough of scoping a model evaluation framework for a small team",
     "Why most prompt engineering guides skip evaluation entirely",
     "What an MLOps engineer salary actually reflects, broken down by responsibility",
-    "Choosing an MLOps certification that teaches pipelines, not just vocabulary"
+    "Choosing an MLOps certification that teaches pipelines, not just vocabulary",
+    "Building a lightweight model evaluation harness from scratch in an afternoon"
   ]
 }
